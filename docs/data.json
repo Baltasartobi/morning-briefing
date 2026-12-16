@@ -1,9 +1,9 @@
 {
- "aktualisiert": "2026-12-14T21:40:11+01:00",
+ "aktualisiert": "2026-12-16T16:16:11+01:00",
  "kernaussagen": [
-  "SMI −0.23%, Nikkei 225 −3.76% am schwächsten",
-  "Franken stabil: EUR/CHF 0.9311 (+0.01%)",
-  "Bitcoin −2.12% auf 46'577 USD"
+  "SMI −0.96%, DAX −1.29% am schwächsten",
+  "Franken schwächer: EUR/CHF 0.9325 (+0.17%)",
+  "Bitcoin −2.36% auf 43'190 USD"
  ],
  "maerkte": [
   {
@@ -12,17 +12,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 14834.259765625,
-   "vortag": 14868.7802734375,
-   "veraenderung_pct": -0.23216771771232825,
-   "datum": "2026-12-14",
+   "kurs": 14611.419921875,
+   "vortag": 14753.2197265625,
+   "veraenderung_pct": -0.9611448030709902,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    15129.490234,
-    15129.19043,
     14918.219727,
     14868.780273,
-    14834.259766
+    14834.259766,
+    14753.219727,
+    14611.419922
    ]
   },
   {
@@ -31,17 +31,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 25358.3203125,
-   "vortag": 25315.599609375,
-   "veraenderung_pct": 0.16875248378149799,
-   "datum": "2026-12-14",
+   "kurs": 24817.66015625,
+   "vortag": 25141.76953125,
+   "veraenderung_pct": -1.2891271419744221,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    25758.990234,
-    25975.259766,
     25605.050781,
     25315.599609,
-    25358.320312
+    25358.320312,
+    25141.769531,
+    24817.660156
    ]
   },
   {
@@ -50,17 +50,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 6075.14990234375,
-   "vortag": 6075.43017578125,
-   "veraenderung_pct": -0.004613227860261748,
-   "datum": "2026-12-14",
+   "kurs": 5950.080078125,
+   "vortag": 6008.2998046875,
+   "veraenderung_pct": -0.9689883736673455,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    6173.870117,
-    6210.299805,
     6120.959961,
     6075.430176,
-    6075.149902
+    6075.149902,
+    6008.299805,
+    5950.080078
    ]
   },
   {
@@ -69,17 +69,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 7011.93994140625,
-   "vortag": 7066.169921875,
-   "veraenderung_pct": -0.7674593318350298,
-   "datum": "2026-12-14",
+   "kurs": 6922.41015625,
+   "vortag": 6893.4599609375,
+   "veraenderung_pct": 0.4199661052149306,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    7257.080078,
-    7258.069824,
     7046.569824,
     7066.169922,
-    7011.939941
+    6984.580078,
+    6893.459961,
+    6922.410156
    ]
   },
   {
@@ -88,17 +88,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 23423.396484375,
-   "vortag": 23587.9609375,
-   "veraenderung_pct": -0.6976629033812576,
-   "datum": "2026-12-14",
+   "kurs": 23304.263671875,
+   "vortag": 23106.4296875,
+   "veraenderung_pct": 0.8561858627688546,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    24026.109375,
-    24063.380859,
     23334.339844,
     23587.960938,
-    23423.396484
+    23308.75,
+    23106.429688,
+    23304.263672
    ]
   },
   {
@@ -107,17 +107,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 57564.609375,
-   "vortag": 59814.0390625,
-   "veraenderung_pct": -3.760705216963456,
-   "datum": "2026-12-11",
+   "kurs": 58198.2109375,
+   "vortag": 58683.55859375,
+   "veraenderung_pct": -0.8270590057599003,
+   "datum": "2026-12-15",
    "ist_heute": false,
    "verlauf": [
-    59623.359375,
-    60012.328125,
     59354.988281,
     59814.039062,
-    57564.609375
+    57564.609375,
+    58683.558594,
+    58198.210938
    ]
   }
  ],
@@ -128,17 +128,17 @@
    "einheit": "",
    "dezimalen": 4,
    "verfuegbar": true,
-   "kurs": 0.9310600161552429,
+   "kurs": 0.9325299859046936,
    "vortag": 0.9309499859809875,
-   "veraenderung_pct": 0.011819128407797308,
-   "datum": "2026-12-14",
+   "veraenderung_pct": 0.16971909850143074,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    0.92655,
-    0.92982,
     0.9294,
     0.93095,
-    0.93106
+    0.93028,
+    0.93095,
+    0.93253
    ]
   },
   {
@@ -147,17 +147,17 @@
    "einheit": "",
    "dezimalen": 4,
    "verfuegbar": true,
-   "kurs": 0.8666099905967712,
-   "vortag": 0.8650500178337097,
-   "veraenderung_pct": 0.18033324442534582,
-   "datum": "2026-12-14",
+   "kurs": 0.8723400235176086,
+   "vortag": 0.8665800094604492,
+   "veraenderung_pct": 0.6646834676864666,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    0.85234,
-    0.85581,
     0.85341,
     0.86505,
-    0.86661
+    0.86262,
+    0.86658,
+    0.87234
    ]
   },
   {
@@ -166,17 +166,17 @@
    "einheit": "USD/Unze",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 3688.300048828125,
-   "vortag": 3743.699951171875,
-   "veraenderung_pct": -1.4798168407275325,
-   "datum": "2026-12-14",
+   "kurs": 3656.10009765625,
+   "vortag": 3738.10009765625,
+   "veraenderung_pct": -2.193627721510538,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    3797.100098,
-    3801.800049,
     3745.800049,
     3743.699951,
-    3688.300049
+    3689.600098,
+    3738.100098,
+    3656.100098
    ]
   },
   {
@@ -185,17 +185,17 @@
    "einheit": "USD/Fass",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 84.93000030517578,
-   "vortag": 84.7699966430664,
-   "veraenderung_pct": 0.18875034616681052,
-   "datum": "2026-12-14",
+   "kurs": 83.83000183105469,
+   "vortag": 83.16999816894531,
+   "veraenderung_pct": 0.7935597891546076,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    90.75,
-    89.699997,
     90.18,
     84.769997,
-    84.93
+    84.779999,
+    83.169998,
+    83.830002
    ]
   },
   {
@@ -204,17 +204,17 @@
    "einheit": "USD",
    "dezimalen": 0,
    "verfuegbar": true,
-   "kurs": 46576.9609375,
-   "vortag": 47585.7734375,
-   "veraenderung_pct": -2.1199876079034286,
-   "datum": "2026-12-14",
+   "kurs": 43190.3203125,
+   "vortag": 44234.39453125,
+   "veraenderung_pct": -2.3603221651703588,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    46876.628906,
-    46930.445312,
     47602.0625,
     47585.773438,
-    46576.960938
+    45696.640625,
+    44234.394531,
+    43190.320312
    ]
   }
  ],
@@ -223,51 +223,51 @@
    "name": "Schweiz",
    "quelle": "snb",
    "verfuegbar": true,
-   "wert": 0.492,
-   "vortag": 0.565,
-   "veraenderung_bp": -7.3,
-   "datum": "2026-12-11",
+   "wert": 0.456,
+   "vortag": 0.485,
+   "veraenderung_bp": -2.9,
+   "datum": "2026-12-15",
    "ist_heute": false,
    "verlauf": [
-    0.609,
-    0.609,
     0.569,
     0.565,
-    0.492
+    0.492,
+    0.485,
+    0.456
    ]
   },
   {
    "name": "Deutschland",
    "quelle": "bundesbank",
    "verfuegbar": true,
-   "wert": 3.18,
-   "vortag": 3.2,
-   "veraenderung_bp": -2.0,
-   "datum": "2026-12-14",
+   "wert": 3.17,
+   "vortag": 3.17,
+   "veraenderung_bp": 0.0,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    3.28,
-    3.24,
     3.24,
     3.2,
-    3.18
+    3.18,
+    3.17,
+    3.17
    ]
   },
   {
    "name": "USA",
    "quelle": "yahoo",
    "verfuegbar": true,
-   "wert": 4.859,
-   "vortag": 4.883,
-   "veraenderung_bp": -2.4,
-   "datum": "2026-12-14",
+   "wert": 4.853,
+   "vortag": 4.839,
+   "veraenderung_bp": 1.4,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    5.004,
-    4.937,
     4.929,
     4.883,
-    4.859
+    4.859,
+    4.839,
+    4.853
    ]
   }
  ],
@@ -278,17 +278,17 @@
    "einheit": "CHF",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 87.37000274658203,
-   "vortag": 87.30999755859375,
-   "veraenderung_pct": 0.06872659450942731,
-   "datum": "2026-12-14",
+   "kurs": 86.44999694824219,
+   "vortag": 87.69000244140625,
+   "veraenderung_pct": -1.4140785250777332,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    87.599998,
-    86.860001,
     86.370003,
     87.309998,
-    87.370003
+    87.370003,
+    87.690002,
+    86.449997
    ]
   },
   {
@@ -297,17 +297,17 @@
    "einheit": "CHF",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 129.5,
-   "vortag": 131.5399932861328,
-   "veraenderung_pct": -1.5508540293865725,
-   "datum": "2026-12-14",
+   "kurs": 129.3800048828125,
+   "vortag": 130.3000030517578,
+   "veraenderung_pct": -0.7060615098987144,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    133.559998,
-    133.639999,
     132.419998,
     131.539993,
-    129.5
+    129.5,
+    130.300003,
+    129.380005
    ]
   },
   {
@@ -316,17 +316,17 @@
    "einheit": "CHF",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 387.70001220703125,
-   "vortag": 393.0,
-   "veraenderung_pct": -1.3485974027910297,
-   "datum": "2026-12-14",
+   "kurs": 388.29998779296875,
+   "vortag": 388.3999938964844,
+   "veraenderung_pct": -0.025748224790722585,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    407.299988,
-    406.399994,
     394.5,
     393.0,
-    387.700012
+    387.700012,
+    388.399994,
+    388.299988
    ]
   },
   {
@@ -335,17 +335,17 @@
    "einheit": "CHF",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 36.970001220703125,
-   "vortag": 37.290000915527344,
-   "veraenderung_pct": -0.8581380717825993,
-   "datum": "2026-12-14",
+   "kurs": 35.81999969482422,
+   "vortag": 36.220001220703125,
+   "veraenderung_pct": -1.1043664063994263,
+   "datum": "2026-12-16",
    "ist_heute": true,
    "verlauf": [
-    37.66,
-    38.139999,
     37.759998,
     37.290001,
-    36.970001
+    36.970001,
+    36.220001,
+    35.82
    ]
   }
  ],
@@ -374,321 +374,321 @@
   ],
   "artikel": [
    {
-    "titel": "Principal says customers can view accounts after outage, but full functionality not yet restored",
-    "link": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
-    "zeit": "2026-12-14T20:13:44+00:00",
+    "titel": "Property Play: Major technology partnership announced to make buildings healthier",
+    "link": "https://www.cnbc.com/2026/12/16/major-technology-partnership-announced-to-make-buildings-healthier.html",
+    "zeit": "2026-12-16T15:14:09+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "OpenAI rolls out AI that lets users control a computer by talking to it",
-    "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-    "zeit": "2026-12-14T20:12:47+00:00",
+    "titel": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+    "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+    "zeit": "2026-12-16T15:13:35+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
-    "link": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
-    "zeit": "2026-12-14T19:47:54+00:00",
+    "titel": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
+    "link": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html",
+    "zeit": "2026-12-16T15:09:38+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-    "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-    "zeit": "2026-12-14T19:46:06+00:00",
+    "titel": "Apple is capping Siri AI just as it gives users more reasons to try it",
+    "link": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+    "zeit": "2026-12-16T14:58:27+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
-    "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
-    "zeit": "2026-12-14T19:43:22+00:00",
+    "titel": "Die Geopolitik bestimmt die G-20. Das spüren vor allem die Schwellenländer",
+    "link": "https://www.nzz.ch/international/g-20-in-miami-schwellenlaender-und-der-ausschluss-suedafrikas-ld.10092856",
+    "zeit": "2026-12-16T14:55:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Apple announces $8.5 billion deal with Micron for memory",
+    "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+    "zeit": "2026-12-16T14:53:36+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-    "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-    "zeit": "2026-12-14T19:41:38+00:00",
+    "titel": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+    "link": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+    "zeit": "2026-12-16T14:45:46+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-    "link": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
-    "zeit": "2026-12-14T19:40:23+00:00",
+    "titel": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+    "link": "https://www.cnbc.com/investingclub/2026/12/16/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+    "zeit": "2026-12-16T14:06:20+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "Options traders see big moves for Oracle's earnings. Here are the trades",
-    "link": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
-    "zeit": "2026-12-14T19:34:37+00:00",
+    "titel": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
+    "link": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
+    "zeit": "2026-12-16T14:00:01+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
-    "link": "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html",
-    "zeit": "2026-12-14T19:32:04+00:00",
+    "titel": "Seit November 2025 hat die Schweiz einen Zolldeal – das waren die Männer, die mit Trump verhandelten",
+    "link": "https://www.nzz.ch/wirtschaft/diese-maenner-haben-trump-besucht-und-sorgen-in-der-schweizer-wirtschaft-fuer-etwas-hoffnung-ld.1910604",
+    "zeit": "2026-12-16T13:52:45+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+    "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+    "zeit": "2026-12-16T13:52:39+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "Boeing to cut more than 800 workers in Washington state",
-    "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
-    "zeit": "2026-12-14T19:25:52+00:00",
+    "titel": "Wie mit China ein konstruktives Auskommen finden? Trump und die G-20 haben eine Chance verpasst",
+    "link": "https://www.nzz.ch/pro/china-trump-und-die-verpasste-chance-der-g-20-eu-sollte-xi-beim-wort-nehmen-ld.10094108",
+    "zeit": "2026-12-16T13:32:50+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+    "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+    "zeit": "2026-12-16T12:55:28+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "Vögel, Flüsse und Gebäude – So sollen die neuen Euro-Noten aussehen",
-    "link": "https://www.srf.ch/news/international/voegel-fluesse-und-gebaeude-so-sollen-die-neuen-euro-noten-aussehen",
-    "zeit": "2026-12-14T18:02:00+00:00",
+    "titel": "MELDUNGEN WIRTSCHAFT - EU-Parlament billigt das Wirtschaftsabkommen mit Indonesien",
+    "link": "https://www.nzz.ch/wirtschaft/cyberangriff-lg-stoppt-weltweite-batterieproduktion-ld.10075772",
+    "zeit": "2026-12-16T12:46:05+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Ein ahnungsloser Bundesrat, eine vorpreschende Staatssekretärin und bestens vernetzte Unternehmer: Was im Schweizer Zollstreit wirklich geschah",
+    "link": "https://www.nzz.ch/wirtschaft/ein-ahnungsloser-bundesrat-eine-vorpreschende-staatssekretaerin-und-bestens-vernetzte-unternehmer-was-im-schweizer-zollstreit-wirklich-geschah-ld.10093319",
+    "zeit": "2026-12-16T12:30:21+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "US-Investmentbank gibt Zürich den Vorzug vor London",
+    "link": "https://www.finews.ch/news/banken/75073-investmentbank-vermoegensverwalterin-oppenheimer-zuerich-europaeisches-privatkundengeschaeft-finma-bewilligung",
+    "zeit": "2026-12-16T11:25:52+00:00",
+    "quelle": "finews.ch",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Patrimonium startet mit «Hypotheken Schweiz»",
+    "link": "https://www.finews.ch/news/finanzplatz/75070-schweizer-pensionskassen-gruendungsinvestoren-anlagegruppe-patrimonium-anlagestiftung-erstrangige-hypotheken",
+    "zeit": "2026-12-16T10:45:55+00:00",
+    "quelle": "finews.ch",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Swiss Re: Rekordschaden «nur» in der Schweiz",
+    "link": "https://www.finews.ch/news/versicherungen/75069-versicherte-schaeden-naturkatastrophen-2026-unter-100-milliarden-dollar-schweiz-teuerstes-unwetter",
+    "zeit": "2026-12-16T09:29:50+00:00",
+    "quelle": "finews.ch",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Im KI-Zeitalter werden Daten zum Nervensystem der Bank",
+    "link": "https://www.finews.ch/news/banken/75065-kuenstliche-intelligenz-ki-banken-datenplattform-datenstrategie-kernbankensystem",
+    "zeit": "2026-12-16T08:43:31+00:00",
+    "quelle": "finews.ch",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Nvidia-Chef unter Druck – Jensen Huang soll weitere Affären eingeräumt haben",
+    "link": "https://www.srf.ch/news/international/nvidia-chef-unter-druck-jensen-huang-soll-weitere-affaeren-eingeraeumt-haben",
+    "zeit": "2026-12-16T08:37:43+00:00",
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
    {
-    "titel": "Storch, Säbelschnäbler, Basstölpel – die europäischen Geldscheine zeigen künftig Vögel",
-    "link": "https://www.nzz.ch/wirtschaft/storch-saebelschnaebler-basstoelpel-die-europaeischen-geldscheine-zeigen-kuenftig-voegel-ld.10091780",
-    "zeit": "2026-12-14T17:22:39+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Selbstbewusst, aber angeschlagen: Katar steckt wegen des Iran-Krieges in seiner tiefsten Krise",
-    "link": "https://www.nzz.ch/international/katar-steckt-wegen-des-iran-kriegs-in-seiner-tiefsten-krise-ld.10086310",
-    "zeit": "2026-12-14T15:13:42+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Zürcher Multi Family Office bereitet den Generationenwechsel vor",
-    "link": "https://www.finews.ch/news/finanzplatz/75014-swissprivate-leitungsteam-coo-cio-juerg-kallay-alexander-kallay-stephan-sola-multi-family-office",
-    "zeit": "2026-12-14T14:39:39+00:00",
+    "titel": "Banque Cramer legt Geldwäscherei-Fall in Italien bei",
+    "link": "https://www.finews.ch/news/banken/75060-banque-cramer-mailand-vergleich-geldwaescherei-kaeslin-eichmann",
+    "zeit": "2026-12-16T08:04:45+00:00",
     "quelle": "finews.ch",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
    {
-    "titel": "Fragwürdige Messungen – Schweizer Skigebiete übertreiben bei Pistenkilometern",
-    "link": "https://www.srf.ch/news/dialog/fragwuerdige-messungen-schweizer-skigebiete-uebertreiben-bei-pistenkilometern",
-    "zeit": "2026-12-14T14:32:59+00:00",
+    "titel": "Infrastrukturboom eröffnet Pensionskassen neue Renditechancen",
+    "link": "https://www.finews.ch/news/finanzplatz/75058-schweizer-pensionskassen-infrastruktur-eigenkapitalanlagen-finanzierungsbedarf-energiewende-digitalisierung-fremdkapitalanlagen",
+    "zeit": "2026-12-16T07:58:37+00:00",
+    "quelle": "finews.ch",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Geplante «Lex-UBS» hat deutlichen Rückhalt in der Bevölkerung",
+    "link": "https://www.finews.ch/news/banken/75056-lex-ubs-umfrage-yougov-zustimmung-verschaerfung",
+    "zeit": "2026-12-16T07:55:08+00:00",
+    "quelle": "finews.ch",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "DIE NEUESTEN ENTWICKLUNGEN - Nvidia-Affäre: Huang räumt laut Medienberichten weitere Affären mit Ausländerinnen ein",
+    "link": "https://www.nzz.ch/wirtschaft/nvidia-affaere-nvidia-fuerchtet-erhebliche-strafen-wegen-taiwan-lieferungen-ld.10058640",
+    "zeit": "2026-12-16T07:34:09+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Prominentes Bankerinnen-Trio steht hinter neuem Zürcher Vermögensverwalter",
+    "link": "https://www.finews.ch/news/finanzplatz/75052-women-wealth-management-zuerich-carine-frick-delaloye-bente-roth-edith-aldewereld-aquila-vermoegensverwaltung",
+    "zeit": "2026-12-16T06:23:42+00:00",
+    "quelle": "finews.ch",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Bain & Company bekommt einen neuen Schweiz-Chef",
+    "link": "https://www.finews.ch/news/finanzplatz/75046-bain-company-schweiz-massimo-lusardi-adrien-bron-unternehmensberater",
+    "zeit": "2026-12-16T05:47:36+00:00",
+    "quelle": "finews.ch",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Schweizer Unternehmen haben wieder mehr Appetit auf Übernahmen",
+    "link": "https://www.finews.ch/news/finanzplatz/75045-2027-belebung-schweizer-m-a-markt-unternehmen-liquide-mittel-konjunkturerwartungen-bewertungen",
+    "zeit": "2026-12-16T05:22:06+00:00",
+    "quelle": "finews.ch",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Heizkosten in der Schweiz – Heizen im Winter: Preisschock trifft Haushalte unterschiedlich",
+    "link": "https://www.srf.ch/news/wirtschaft/heizkosten-in-der-schweiz-heizen-im-winter-preisschock-trifft-haushalte-unterschiedlich",
+    "zeit": "2026-12-16T04:55:00+00:00",
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
    {
-    "titel": "Zurich formiert das Führungsteam für die Spezialversicherungen",
-    "link": "https://www.finews.ch/news/versicherungen/75010-zurich-insurance-group-integration-spezialversicherer-beazley-neues-fuehrungsteam-zusaetzlichen-jahresumsatz-von-rund-1-5-milliarden-dollar",
-    "zeit": "2026-12-14T14:05:35+00:00",
-    "quelle": "finews.ch",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Immobilienkrise: Erste deutsche Privatbank muss gestützt werden",
-    "link": "https://www.finews.ch/news/banken/75006-krise-deutscher-immobilienmarkt-einlagensicherungsfonds-deutscher-privatbanken-merkur-privatbank-bis-175-millionen-euro-unter-die-arme",
-    "zeit": "2026-12-14T12:57:21+00:00",
-    "quelle": "finews.ch",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Lieferdienste – GAV bewilligt: Höhere Mindestlöhne, mehr Kontrollen ab 2027",
-    "link": "https://www.srf.ch/news/schweiz/lieferdienste-gav-bewilligt-hoehere-mindestloehne-mehr-kontrollen-ab-2027",
-    "zeit": "2026-12-14T12:41:51+00:00",
+    "titel": "Testament von US-Investor – «Wenn schon Milliardär, dann wenigstens so wie Warren Buffett»",
+    "link": "https://www.srf.ch/news/international/testament-von-us-investor-wenn-schon-milliardaer-dann-wenigstens-so-wie-warren-buffett",
+    "zeit": "2026-12-16T04:50:58+00:00",
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
    {
-    "titel": "Weiterer ETF-Emittent wird an der SIX aktiv",
-    "link": "https://www.finews.ch/news/finanzplatz/74998-six-etf-emittenten-t-rowe-price",
-    "zeit": "2026-12-14T11:56:25+00:00",
-    "quelle": "finews.ch",
+    "titel": "KOMMENTAR - Klima der Angst: Mit politischen Säuberungskampagnen lähmt Xi Jinping die chinesische Wirtschaft",
+    "link": "https://www.nzz.ch/meinung/klima-der-angst-mit-politischen-saeuberungskampagnen-laehmt-xi-jinping-die-chinesische-wirtschaft-ld.10089731",
+    "zeit": "2026-12-16T04:35:00+00:00",
+    "quelle": "NZZ Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
    {
-    "titel": "Neuer Partner bei Wenger Plattner",
-    "link": "https://www.finews.ch/news/finanzplatz/74994-neuer-partner-wenger-plattner-adam-herzfeld",
-    "zeit": "2026-12-14T09:35:26+00:00",
-    "quelle": "finews.ch",
+    "titel": "Herzog & de Meuron haben ausgerechnet in Basel ein Problem: Die Biotech-Firmen verschmähen ihr Bürogebäude",
+    "link": "https://www.nzz.ch/wirtschaft/kunden-aus-der-biotech-branche-geben-sich-in-basel-nur-mit-dem-neuesten-vom-neuen-zufrieden-ld.10093199",
+    "zeit": "2026-12-16T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
    {
-    "titel": "Lohnrunde 2027 – Kaum höhere Reallöhne in der Schweiz",
-    "link": "https://www.srf.ch/news/wirtschaft/lohnrunde-2027-kaum-hoehere-realloehne-in-der-schweiz",
-    "zeit": "2026-12-14T08:34:01+00:00",
+    "titel": "INTERVIEW - «Booms dauern immer länger, als es für den Finanzmarkt gesund ist»: Vier Experten diskutieren die grossen Börsentrends",
+    "link": "https://www.nzz.ch/wirtschaft/booms-dauern-immer-laenger-als-es-fuer-den-finanzmarkt-gesund-ist-vier-experten-diskutieren-die-grossen-boersentrends-ld.10087390",
+    "zeit": "2026-12-16T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "INTERVIEW - «In Frankreich hört man heute wieder das Wort vom deutschen Revanchismus»",
+    "link": "https://www.nzz.ch/international/in-frankreich-hoert-man-heute-wieder-das-wort-vom-deutschen-revanchismus-ld.10091822",
+    "zeit": "2026-12-16T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Zunehmender Einsatz von KI – Bund verzeichnet im November Rekord bei den Cyberangriffen",
+    "link": "https://www.srf.ch/news/wirtschaft/zunehmender-einsatz-von-ki-bund-verzeichnet-im-november-rekord-bei-den-cyberangriffen",
+    "zeit": "2026-12-15T17:44:25+00:00",
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
    {
-    "titel": "SNB reduziert Faktor für Sichtguthaben erneut",
-    "link": "https://www.finews.ch/news/finanzplatz/74992-snb-sichtguthaben-faktor-verzinsung-feb-2027",
-    "zeit": "2026-12-14T08:20:19+00:00",
-    "quelle": "finews.ch",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Börsennovize Ascend liefert «Hacken und Schaufeln»",
-    "link": "https://www.finews.ch/news/finanzplatz/74991-ascend-sport-technology-ipo-six-boersennovize-sportwerbung-ersterhandelstag",
-    "zeit": "2026-12-14T08:16:09+00:00",
-    "quelle": "finews.ch",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Zuger Immobilienfonds-Anbieter startet mit einer eigenen Anlagestiftung",
-    "link": "https://www.finews.ch/news/finanzplatz/74990-zuger-fondsleitung-pure-funds-schweizer-pensionskassen-eigene-anlagestiftung-praesidium-des-stiftungsrats-direktor-des-schweizerischen-pensionskassenverbands-asip",
-    "zeit": "2026-12-14T06:55:25+00:00",
-    "quelle": "finews.ch",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Flexibles Arbeiten – Arbeiten, wann es passt?",
-    "link": "https://www.srf.ch/news/wirtschaft/flexibles-arbeiten-arbeiten-wann-es-passt",
-    "zeit": "2026-12-14T05:16:18+00:00",
+    "titel": "Hände weg vom Steuer – EU gibt grünes Licht für assistiertes Fahren von Tesla",
+    "link": "https://www.srf.ch/news/wirtschaft/haende-weg-vom-steuer-eu-gibt-gruenes-licht-fuer-assistiertes-fahren-von-tesla",
+    "zeit": "2026-12-15T16:45:40+00:00",
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
    {
-    "titel": "Economiesuisse-Präsident soll Bankrat der Nationalbank werden",
-    "link": "https://www.finews.ch/news/banken/74986-silvan-wildhaber-economiesuisse-bankrat-mitglied-snb-nationalbank",
-    "zeit": "2026-12-14T05:08:14+00:00",
-    "quelle": "finews.ch",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Am G-20-Gipfeltreffen wollen Xi Jinping und Donald Trump ihren Handelskonflikt einfrieren",
-    "link": "https://www.nzz.ch/wirtschaft/in-miami-wollen-xi-jinping-und-donald-trump-ihren-handelskonflikt-einfrieren-aber-das-ist-einfacher-gesagt-als-getan-ld.10090232",
-    "zeit": "2026-12-14T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Eines der grössten Werke für Blutplasmamedikamente steht in Bern – doch ohne Spender aus Deutschland ginge dort nichts",
-    "link": "https://www.nzz.ch/wirtschaft/deutsche-blutplasma-spender-sind-fuer-pharmafabrik-in-bern-essenziell-ld.10085625",
-    "zeit": "2026-12-14T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Die Spuren von UBS-Präsident Colm Kelleher in Washington: Was die Kalender der Fed-Chefs über die Schweiz verraten",
-    "link": "https://www.nzz.ch/wirtschaft/die-spuren-von-ubs-praesident-colm-kelleher-in-washington-was-die-kalender-der-fed-chefs-ueber-die-schweiz-verraten-ld.10076703",
-    "zeit": "2026-12-14T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Oleg ist tot. Sein Schicksal ermöglicht einen ungeschönten Blick in die russische Kriegsmaschinerie",
-    "link": "https://www.nzz.ch/visuals/einer-von-580-000-das-kurze-kriegsleben-des-russischen-soldaten-oleg-ld.10081240",
-    "zeit": "2026-12-14T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Nach einer Hacking-Welle will Australien die KI-Konzerne in die Pflicht nehmen",
-    "link": "https://www.nzz.ch/wirtschaft/nach-einer-hacking-welle-will-australien-die-ki-konzerne-in-die-pflicht-nehmen-ld.10091200",
-    "zeit": "2026-12-14T04:25:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "GASTBEITRAG - Ein Federstrich in Washington genügt – und Europas KI ist abgeschaltet",
-    "link": "https://www.nzz.ch/meinung/ein-federstrich-in-washington-genuegt-und-europas-ki-ist-abgeschaltet-ld.10069783",
-    "zeit": "2026-12-14T04:25:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "J.P. Morgan forciert das Tempo in der Schweiz",
-    "link": "https://www.finews.ch/news/banken/74984-jp-morgan-schweiz-reinout-boettcher-private-banking-marktanteil-wachstumsstrategie-2030-investmentbanking",
-    "zeit": "2026-12-13T14:28:57+00:00",
-    "quelle": "finews.ch",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Neue Daten – So viele Milliarden Steuern zahlen US-Konzerne in der Schweiz",
-    "link": "https://www.srf.ch/news/dialog/neue-daten-so-viele-milliarden-steuern-zahlen-us-konzerne-in-der-schweiz",
-    "zeit": "2026-12-13T09:11:51+00:00",
+    "titel": "Studie der KOF – Stellenabbau durch KI: Darum ist die Schweiz früh betroffen",
+    "link": "https://www.srf.ch/news/wirtschaft/studie-der-kof-stellenabbau-durch-ki-darum-ist-die-schweiz-frueh-betroffen",
+    "zeit": "2026-12-15T15:21:44+00:00",
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
    {
-    "titel": "Unsicherer Arbeitsmarkt – Uni-Absolventen haben es aktuell schwer – aber sie können hoffen",
-    "link": "https://www.srf.ch/news/wirtschaft/unsicherer-arbeitsmarkt-uni-absolventen-haben-es-aktuell-schwer-aber-sie-koennen-hoffen",
-    "zeit": "2026-12-13T06:56:38+00:00",
+    "titel": "Letzter Wille des Milliardärs – Warren Buffett vermacht langjährigen Angestellten Millionen",
+    "link": "https://www.srf.ch/news/international/usa/letzter-wille-des-milliardaers-warren-buffett-vermacht-langjaehrigen-angestellten-millionen",
+    "zeit": "2026-12-15T13:03:16+00:00",
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
    {
-    "titel": "Nicky Hilton plädiert für gute Manieren – und wird zum Symbol für die entrückten Superreichen Amerikas",
-    "link": "https://www.nzz.ch/wirtschaft/nicky-hilton-plaediert-fuer-gute-manieren-und-wird-zum-symbol-fuer-die-entrueckten-superreichen-amerikas-ld.10090644",
-    "zeit": "2026-12-13T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Die Gnade der späten Geburt: Selbst Arme leben heute besser als der Sonnenkönig",
-    "link": "https://www.nzz.ch/wirtschaft/die-gnade-der-spaeten-geburt-selbst-arme-leben-heute-besser-als-der-sonnenkoenig-ld.10089667",
-    "zeit": "2026-12-13T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Druck aus den USA – Medikamentenpreis-Dilemma: Die Diskussion geht erst richtig los",
-    "link": "https://www.srf.ch/news/wirtschaft/druck-aus-den-usa-medikamentenpreis-dilemma-die-diskussion-geht-erst-richtig-los",
-    "zeit": "2026-12-12T19:45:58+00:00",
+    "titel": "Boom von Rechenzentren – ABB investiert 200 Millionen Dollar in europäische Produktion",
+    "link": "https://www.srf.ch/news/schweiz/boom-von-rechenzentren-abb-investiert-200-millionen-dollar-in-europaeische-produktion",
+    "zeit": "2026-12-15T09:34:40+00:00",
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
    {
-    "titel": "«Digitale Form von Bargeld» – Digitaler Euro rückt näher: Wie funktioniert die Idee?",
-    "link": "https://www.srf.ch/news/wirtschaft/digitale-form-von-bargeld-digitaler-euro-rueckt-naeher-wie-funktioniert-die-idee",
-    "zeit": "2026-12-11T14:46:14+00:00",
+    "titel": "Fusion Trump Media mit TAE – Die umstrittenen Trump-Geschäfte mit der Atomfusion",
+    "link": "https://www.srf.ch/news/wirtschaft/fusion-trump-media-mit-tae-die-umstrittenen-trump-geschaefte-mit-der-atomfusion",
+    "zeit": "2026-12-15T04:45:33+00:00",
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
    {
-    "titel": "Keine Einigung bei GAV – Swiss und Piloten starten vertragslos ins neue Jahr",
-    "link": "https://www.srf.ch/news/wirtschaft/keine-einigung-bei-gav-swiss-und-piloten-starten-vertragslos-ins-neue-jahr",
-    "zeit": "2026-12-11T13:07:51+00:00",
+    "titel": "Bremgarten und Zürich – Das Business hinter dem Weihnachtsmarkt",
+    "link": "https://www.srf.ch/news/wirtschaft/bremgarten-und-zuerich-das-business-hinter-dem-weihnachtsmarkt",
+    "zeit": "2026-12-15T04:41:33+00:00",
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
