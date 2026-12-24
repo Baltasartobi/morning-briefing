@@ -1,9 +1,9 @@
 {
- "aktualisiert": "2026-12-24T12:20:25+01:00",
+ "aktualisiert": "2026-12-24T18:54:13+01:00",
  "kernaussagen": [
   "SMI +1.07%, DAX +1.41% führt",
-  "Franken stärker: EUR/CHF 0.9246 (−0.10%)",
-  "Bitcoin +2.63% auf 48'234 USD"
+  "Franken stärker: EUR/CHF 0.9233 (−0.25%)",
+  "Bitcoin +5.28% auf 49'480 USD"
  ],
  "maerkte": [
   {
@@ -50,9 +50,9 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 6241.5,
+   "kurs": 6257.18994140625,
    "vortag": 6241.5,
-   "veraenderung_pct": 0.0,
+   "veraenderung_pct": 0.25138094057919336,
    "datum": "2026-12-24",
    "ist_heute": true,
    "verlauf": [
@@ -60,7 +60,7 @@
     6160.259766,
     6173.029785,
     6241.5,
-    6241.5
+    6257.189941
    ]
   },
   {
@@ -69,17 +69,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 7378.43994140625,
-   "vortag": 7318.06982421875,
-   "veraenderung_pct": 0.8249459029170181,
-   "datum": "2026-12-23",
-   "ist_heute": false,
+   "kurs": 7423.14990234375,
+   "vortag": 7378.43994140625,
+   "veraenderung_pct": 0.6059541216375086,
+   "datum": "2026-12-24",
+   "ist_heute": true,
    "verlauf": [
-    7196.600098,
     7301.330078,
     7349.160156,
     7318.069824,
-    7378.439941
+    7378.439941,
+    7423.149902
    ]
   },
   {
@@ -88,17 +88,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 25028.9609375,
-   "vortag": 24745.98046875,
-   "veraenderung_pct": 1.143541146439353,
-   "datum": "2026-12-23",
-   "ist_heute": false,
+   "kurs": 25165.470703125,
+   "vortag": 25028.9609375,
+   "veraenderung_pct": 0.5454072422977463,
+   "datum": "2026-12-24",
+   "ist_heute": true,
    "verlauf": [
-    24420.179688,
     24888.179688,
     25017.279297,
     24745.980469,
-    25028.960938
+    25028.960938,
+    25165.470703
    ]
   },
   {
@@ -107,17 +107,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 60615.390625,
-   "vortag": 60196.62890625,
-   "veraenderung_pct": 0.6956564285388378,
-   "datum": "2026-12-24",
-   "ist_heute": true,
+   "kurs": 60196.62890625,
+   "vortag": 61013.6015625,
+   "veraenderung_pct": -1.3390008708355383,
+   "datum": "2026-12-23",
+   "ist_heute": false,
    "verlauf": [
+    59765.960938,
     60482.351562,
     61438.761719,
     61013.601562,
-    60196.628906,
-    60615.390625
+    60196.628906
    ]
   }
  ],
@@ -128,9 +128,9 @@
    "einheit": "",
    "dezimalen": 4,
    "verfuegbar": true,
-   "kurs": 0.9246299862861633,
+   "kurs": 0.9232500195503235,
    "vortag": 0.9255599975585938,
-   "veraenderung_pct": -0.10048092775006845,
+   "veraenderung_pct": -0.2495762580884464,
    "datum": "2026-12-24",
    "ist_heute": true,
    "verlauf": [
@@ -138,7 +138,7 @@
     0.92733,
     0.92665,
     0.92556,
-    0.92463
+    0.92325
    ]
   },
   {
@@ -147,9 +147,9 @@
    "einheit": "",
    "dezimalen": 4,
    "verfuegbar": true,
-   "kurs": 0.8654999732971191,
+   "kurs": 0.8622599840164185,
    "vortag": 0.8648399710655212,
-   "veraenderung_pct": 0.07631495463660265,
+   "veraenderung_pct": -0.2983195892211299,
    "datum": "2026-12-24",
    "ist_heute": true,
    "verlauf": [
@@ -157,7 +157,7 @@
     0.86828,
     0.86571,
     0.86484,
-    0.8655
+    0.86226
    ]
   },
   {
@@ -166,9 +166,9 @@
    "einheit": "USD/Unze",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 3661.699951171875,
+   "kurs": 3647.39990234375,
    "vortag": 3618.60009765625,
-   "veraenderung_pct": 1.191064288743604,
+   "veraenderung_pct": 0.7958824935132558,
    "datum": "2026-12-24",
    "ist_heute": true,
    "verlauf": [
@@ -176,7 +176,7 @@
     3635.899902,
     3607.300049,
     3618.600098,
-    3661.699951
+    3647.399902
    ]
   },
   {
@@ -185,9 +185,9 @@
    "einheit": "USD/Fass",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 88.2699966430664,
+   "kurs": 88.04000091552734,
    "vortag": 90.6500015258789,
-   "veraenderung_pct": -2.6254879677338527,
+   "veraenderung_pct": -2.87920636118959,
    "datum": "2026-12-24",
    "ist_heute": true,
    "verlauf": [
@@ -195,7 +195,7 @@
     90.610001,
     93.900002,
     90.650002,
-    88.269997
+    88.040001
    ]
   },
   {
@@ -204,9 +204,9 @@
    "einheit": "USD",
    "dezimalen": 0,
    "verfuegbar": true,
-   "kurs": 48234.44921875,
+   "kurs": 49480.3515625,
    "vortag": 46998.78515625,
-   "veraenderung_pct": 2.6291404307408506,
+   "veraenderung_pct": 5.280065001680145,
    "datum": "2026-12-24",
    "ist_heute": true,
    "verlauf": [
@@ -214,7 +214,7 @@
     44984.320312,
     47983.519531,
     46998.785156,
-    48234.449219
+    49480.351562
    ]
   }
  ],
@@ -257,17 +257,17 @@
    "name": "USA",
    "quelle": "yahoo",
    "verfuegbar": true,
-   "wert": 5.028,
-   "vortag": 5.011,
-   "veraenderung_bp": 1.7,
-   "datum": "2026-12-23",
-   "ist_heute": false,
+   "wert": 5.032,
+   "vortag": 5.028,
+   "veraenderung_bp": 0.4,
+   "datum": "2026-12-24",
+   "ist_heute": true,
    "verlauf": [
-    4.971,
     4.979,
     5.01,
     5.011,
-    5.028
+    5.028,
+    5.032
    ]
   }
  ],
@@ -374,12 +374,84 @@
   ],
   "artikel": [
    {
-    "titel": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-    "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-    "zeit": "2026-12-24T11:18:11+00:00",
+    "titel": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+    "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+    "zeit": "2026-12-24T16:44:04+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
+   },
+   {
+    "titel": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+    "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+    "zeit": "2026-12-24T16:34:28+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+    "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+    "zeit": "2026-12-24T16:11:59+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Business is booming in the year-round Christmas town",
+    "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+    "zeit": "2026-12-24T16:08:01+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "MELDUNGEN WIRTSCHAFT - Gericht verbietet Meta-Brillen in den Niederlanden",
+    "link": "https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736",
+    "zeit": "2026-12-24T15:00:10+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Streit um Smart Glasses – Heimliches Filmen: Gericht nimmt Meta in die Verantwortung",
+    "link": "https://www.srf.ch/news/wirtschaft/streit-um-smart-glasses-heimliches-filmen-gericht-nimmt-meta-in-die-verantwortung",
+    "zeit": "2026-12-24T14:47:49+00:00",
+    "quelle": "SRF Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+    "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+    "zeit": "2026-12-24T14:18:35+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+    "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+    "zeit": "2026-12-24T13:43:10+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+    "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+    "zeit": "2026-12-24T13:15:01+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Smart Glasses – Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
+    "link": "https://www.srf.ch/news/wirtschaft/smart-glasses-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden",
+    "zeit": "2026-12-24T12:47:33+00:00",
+    "quelle": "SRF Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
    },
    {
     "titel": "Schlechtes Signal für die Schweizer Uhrenindustrie: Maurice Lacroix wird für 17 Millionen in die Türkei verkauft",
@@ -492,62 +564,6 @@
     "quelle": "NZZ Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
-   },
-   {
-    "titel": "«Sie werden dich nicht erwischen», schreibt Tom. Für 11 000 Franken hilft er Ukrainern, aus dem Land zu fliehen",
-    "link": "https://www.nzz.ch/international/flucht-aus-der-ukraine-ein-schlepper-organisiert-ausreise-ld.10027238",
-    "zeit": "2026-12-24T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-    "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-    "zeit": "2026-12-24T00:40:47+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-    "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-    "zeit": "2026-12-24T00:27:47+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-    "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-    "zeit": "2026-12-23T22:19:53+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-    "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-    "zeit": "2026-12-23T22:12:49+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-    "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-    "zeit": "2026-12-23T21:55:01+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-    "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-    "zeit": "2026-12-23T21:37:12+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
    },
    {
     "titel": "Weihnachtsgeschäft – Erwachsene treiben die Nachfrage nach Spielwaren",
@@ -674,22 +690,6 @@
     "link": "https://www.finews.ch/news/banken/75172-unicredit-chef-andrea-orcel-erfolg-uebernahmekampf-commerzbank-vorstandschefin-bettina-orlopp-drei-ihrer-vorstandskollegen-treten-zurueck-antrag-vertrauensentzug-zurueckziehen",
     "zeit": "2026-12-22T08:20:54+00:00",
     "quelle": "finews.ch",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Schlechtere Wetterbedingungen – BKW senkt Gewinnprognose für 2026 deutlich",
-    "link": "https://www.srf.ch/news/wirtschaft/schlechtere-wetterbedingungen-bkw-senkt-gewinnprognose-fuer-2026-deutlich",
-    "zeit": "2026-12-22T07:37:21+00:00",
-    "quelle": "SRF Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Führungswechsel bei der Migros – Keine Sonntagsfahrt für den neuen Migros-Chef",
-    "link": "https://www.srf.ch/news/wirtschaft/fuehrungswechsel-bei-der-migros-keine-sonntagsfahrt-fuer-den-neuen-migros-chef",
-    "zeit": "2026-12-21T18:58:58+00:00",
-    "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    }
