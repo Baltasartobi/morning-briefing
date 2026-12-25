@@ -1,9 +1,9 @@
 {
- "aktualisiert": "2026-12-25T12:26:46+01:00",
+ "aktualisiert": "2026-12-25T18:54:39+01:00",
  "kernaussagen": [
   "SMI +1.07%, DAX +1.41% führt",
   "Franken stärker: EUR/CHF 0.9223 (−0.14%)",
-  "Bitcoin +2.13% auf 50'235 USD"
+  "Gold +0.78% auf 3'646.70 USD/Unze"
  ],
  "maerkte": [
   {
@@ -107,17 +107,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 60245.0390625,
-   "vortag": 60615.390625,
-   "veraenderung_pct": -0.610986019691262,
-   "datum": "2026-12-25",
-   "ist_heute": true,
+   "kurs": 60615.390625,
+   "vortag": 60196.62890625,
+   "veraenderung_pct": 0.6956564285388378,
+   "datum": "2026-12-24",
+   "ist_heute": false,
    "verlauf": [
+    60482.351562,
     61438.761719,
     61013.601562,
     60196.628906,
-    60615.390625,
-    60245.039062
+    60615.390625
    ]
   }
  ],
@@ -204,9 +204,9 @@
    "einheit": "USD",
    "dezimalen": 0,
    "verfuegbar": true,
-   "kurs": 50234.96875,
+   "kurs": 49384.23828125,
    "vortag": 49187.49609375,
-   "veraenderung_pct": 2.1295506773785444,
+   "veraenderung_pct": 0.3999841486645561,
    "datum": "2026-12-25",
    "ist_heute": true,
    "verlauf": [
@@ -214,7 +214,7 @@
     47983.519531,
     46998.785156,
     49187.496094,
-    50234.96875
+    49384.238281
    ]
   }
  ],
@@ -374,6 +374,14 @@
   ],
   "artikel": [
    {
+    "titel": "AI is accelerating cyberattacks. The playbook looks familiar",
+    "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+    "zeit": "2026-12-25T12:00:01+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
     "titel": "325 000 Franken Umsatz, aber nur 6500 Franken von Spotify: Wie sich Schweizer Pop-Stars als KMU neu erfinden",
     "link": "https://www.nzz.ch/wirtschaft/325-000-franken-umsatz-aber-nur-6500-franken-von-spotify-wie-sich-schweizer-pop-stars-als-kmu-neu-erfinden-ld.10079539",
     "zeit": "2026-12-25T04:30:00+00:00",
@@ -516,14 +524,6 @@
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
-   },
-   {
-    "titel": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-    "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-    "zeit": "2026-12-24T06:41:17+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
    },
    {
     "titel": "DIE NEUESTEN ENTWICKLUNGEN - Handelsstreit: USA und China verlängern Stillhalteabkommen um weitere sechs Monate",
