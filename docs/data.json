@@ -1,9 +1,9 @@
 {
- "aktualisiert": "2026-12-24T18:54:13+01:00",
+ "aktualisiert": "2026-12-25T12:26:46+01:00",
  "kernaussagen": [
   "SMI +1.07%, DAX +1.41% führt",
-  "Franken stärker: EUR/CHF 0.9233 (−0.25%)",
-  "Bitcoin +5.28% auf 49'480 USD"
+  "Franken stärker: EUR/CHF 0.9223 (−0.14%)",
+  "Bitcoin +2.13% auf 50'235 USD"
  ],
  "maerkte": [
   {
@@ -54,7 +54,7 @@
    "vortag": 6241.5,
    "veraenderung_pct": 0.25138094057919336,
    "datum": "2026-12-24",
-   "ist_heute": true,
+   "ist_heute": false,
    "verlauf": [
     6120.589844,
     6160.259766,
@@ -69,17 +69,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 7423.14990234375,
+   "kurs": 7430.93017578125,
    "vortag": 7378.43994140625,
-   "veraenderung_pct": 0.6059541216375086,
+   "veraenderung_pct": 0.7114001711992834,
    "datum": "2026-12-24",
-   "ist_heute": true,
+   "ist_heute": false,
    "verlauf": [
     7301.330078,
     7349.160156,
     7318.069824,
     7378.439941,
-    7423.149902
+    7430.930176
    ]
   },
   {
@@ -88,17 +88,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 25165.470703125,
+   "kurs": 25187.150390625,
    "vortag": 25028.9609375,
-   "veraenderung_pct": 0.5454072422977463,
+   "veraenderung_pct": 0.6320256502857502,
    "datum": "2026-12-24",
-   "ist_heute": true,
+   "ist_heute": false,
    "verlauf": [
     24888.179688,
     25017.279297,
     24745.980469,
     25028.960938,
-    25165.470703
+    25187.150391
    ]
   },
   {
@@ -107,17 +107,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 60196.62890625,
-   "vortag": 61013.6015625,
-   "veraenderung_pct": -1.3390008708355383,
-   "datum": "2026-12-23",
-   "ist_heute": false,
+   "kurs": 60245.0390625,
+   "vortag": 60615.390625,
+   "veraenderung_pct": -0.610986019691262,
+   "datum": "2026-12-25",
+   "ist_heute": true,
    "verlauf": [
-    59765.960938,
-    60482.351562,
     61438.761719,
     61013.601562,
-    60196.628906
+    60196.628906,
+    60615.390625,
+    60245.039062
    ]
   }
  ],
@@ -128,17 +128,17 @@
    "einheit": "",
    "dezimalen": 4,
    "verfuegbar": true,
-   "kurs": 0.9232500195503235,
-   "vortag": 0.9255599975585938,
-   "veraenderung_pct": -0.2495762580884464,
-   "datum": "2026-12-24",
+   "kurs": 0.9223099946975708,
+   "vortag": 0.9236299991607666,
+   "veraenderung_pct": -0.14291485382622593,
+   "datum": "2026-12-25",
    "ist_heute": true,
    "verlauf": [
-    0.93008,
     0.92733,
     0.92665,
     0.92556,
-    0.92325
+    0.92363,
+    0.92231
    ]
   },
   {
@@ -147,17 +147,17 @@
    "einheit": "",
    "dezimalen": 4,
    "verfuegbar": true,
-   "kurs": 0.8622599840164185,
-   "vortag": 0.8648399710655212,
-   "veraenderung_pct": -0.2983195892211299,
-   "datum": "2026-12-24",
+   "kurs": 0.8611000180244446,
+   "vortag": 0.8654199838638306,
+   "veraenderung_pct": -0.49917565112128637,
+   "datum": "2026-12-25",
    "ist_heute": true,
    "verlauf": [
-    0.86678,
     0.86828,
     0.86571,
     0.86484,
-    0.86226
+    0.86542,
+    0.8611
    ]
   },
   {
@@ -166,17 +166,17 @@
    "einheit": "USD/Unze",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 3647.39990234375,
+   "kurs": 3646.699951171875,
    "vortag": 3618.60009765625,
-   "veraenderung_pct": 0.7958824935132558,
+   "veraenderung_pct": 0.7765393455282599,
    "datum": "2026-12-24",
-   "ist_heute": true,
+   "ist_heute": false,
    "verlauf": [
     3677.899902,
     3635.899902,
     3607.300049,
     3618.600098,
-    3647.399902
+    3646.699951
    ]
   },
   {
@@ -185,17 +185,17 @@
    "einheit": "USD/Fass",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 88.04000091552734,
+   "kurs": 90.80000305175781,
    "vortag": 90.6500015258789,
-   "veraenderung_pct": -2.87920636118959,
+   "veraenderung_pct": 0.16547327452176575,
    "datum": "2026-12-24",
-   "ist_heute": true,
+   "ist_heute": false,
    "verlauf": [
     90.019997,
     90.610001,
     93.900002,
     90.650002,
-    88.040001
+    90.800003
    ]
   },
   {
@@ -204,17 +204,17 @@
    "einheit": "USD",
    "dezimalen": 0,
    "verfuegbar": true,
-   "kurs": 49480.3515625,
-   "vortag": 46998.78515625,
-   "veraenderung_pct": 5.280065001680145,
-   "datum": "2026-12-24",
+   "kurs": 50234.96875,
+   "vortag": 49187.49609375,
+   "veraenderung_pct": 2.1295506773785444,
+   "datum": "2026-12-25",
    "ist_heute": true,
    "verlauf": [
-    46406.328125,
     44984.320312,
     47983.519531,
     46998.785156,
-    49480.351562
+    49187.496094,
+    50234.96875
    ]
   }
  ],
@@ -257,17 +257,17 @@
    "name": "USA",
    "quelle": "yahoo",
    "verfuegbar": true,
-   "wert": 5.032,
+   "wert": 5.028,
    "vortag": 5.028,
-   "veraenderung_bp": 0.4,
+   "veraenderung_bp": 0.0,
    "datum": "2026-12-24",
-   "ist_heute": true,
+   "ist_heute": false,
    "verlauf": [
     4.979,
     5.01,
     5.011,
     5.028,
-    5.032
+    5.028
    ]
   }
  ],
@@ -374,6 +374,70 @@
   ],
   "artikel": [
    {
+    "titel": "325 000 Franken Umsatz, aber nur 6500 Franken von Spotify: Wie sich Schweizer Pop-Stars als KMU neu erfinden",
+    "link": "https://www.nzz.ch/wirtschaft/325-000-franken-umsatz-aber-nur-6500-franken-von-spotify-wie-sich-schweizer-pop-stars-als-kmu-neu-erfinden-ld.10079539",
+    "zeit": "2026-12-25T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "In Lateinamerika verschärft sich der Machtkampf zwischen China und den USA",
+    "link": "https://www.nzz.ch/pro/china-gegen-usa-machtkamp-in-lateinamerika-nimmt-zu-ld.10098608",
+    "zeit": "2026-12-25T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Wiederaufbau in Rekordzeit: Eine Explosion zerstörte im Mai die Raketenstartrampe von Blue Origin. Jetzt ist sie wieder bereit für Weltraumflüge",
+    "link": "https://www.nzz.ch/wissenschaft/blue-origins-raketen-startrampe-wiederaufbau-in-rekordzeit-ld.10096567",
+    "zeit": "2026-12-25T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "INTERVIEW - «Neutralität war nie eine unveränderliche Grösse», sagt die Historikerin",
+    "link": "https://www.nzz.ch/pro/weltgeschichte-historikerin-studer-hinterfragt-die-mythen-der-schweiz-ld.10087286",
+    "zeit": "2026-12-25T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Copper faces a $332 billion mining investment gap even as prices slide",
+    "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+    "zeit": "2026-12-25T02:26:05+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+    "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+    "zeit": "2026-12-25T00:22:25+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Business is booming in the year-round Christmas town",
+    "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+    "zeit": "2026-12-24T22:35:24+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Streit um Smart Glasses – Heimliches Filmen: Gericht nimmt Meta in die Verantwortung",
+    "link": "https://www.srf.ch/news/wirtschaft/streit-um-smart-glasses-heimliches-filmen-gericht-nimmt-meta-in-die-verantwortung",
+    "zeit": "2026-12-24T18:38:42+00:00",
+    "quelle": "SRF Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
     "titel": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
     "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
     "zeit": "2026-12-24T16:44:04+00:00",
@@ -398,26 +462,10 @@
     "sprache": "en"
    },
    {
-    "titel": "Business is booming in the year-round Christmas town",
-    "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-    "zeit": "2026-12-24T16:08:01+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
     "titel": "MELDUNGEN WIRTSCHAFT - Gericht verbietet Meta-Brillen in den Niederlanden",
     "link": "https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736",
     "zeit": "2026-12-24T15:00:10+00:00",
     "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Streit um Smart Glasses – Heimliches Filmen: Gericht nimmt Meta in die Verantwortung",
-    "link": "https://www.srf.ch/news/wirtschaft/streit-um-smart-glasses-heimliches-filmen-gericht-nimmt-meta-in-die-verantwortung",
-    "zeit": "2026-12-24T14:47:49+00:00",
-    "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
@@ -462,8 +510,8 @@
     "sprache": "de"
    },
    {
-    "titel": "Cyberangriffe und Datenlecks – Interdiscount ist Opfer einer Cyberattacke",
-    "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-interdiscount-ist-opfer-einer-cyberattacke",
+    "titel": "Cyberangriffe und Datenlecks – Datenleck bei RailAway trifft rund 31'000 Kundenkonten",
+    "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-datenleck-bei-railaway-trifft-rund-31-000-kundenkonten",
     "zeit": "2026-12-24T09:03:46+00:00",
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
@@ -473,22 +521,6 @@
     "titel": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
     "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
     "zeit": "2026-12-24T06:41:17+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-    "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-    "zeit": "2026-12-24T06:07:43+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-    "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-    "zeit": "2026-12-24T06:00:02+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
@@ -528,38 +560,6 @@
    {
     "titel": "Handwerk, Hightech und Gottvertrauen: wie Läderach aus der Glarner Provinz ein globales Schokoladen-Imperium aufbaut",
     "link": "https://www.nzz.ch/wirtschaft/handwerk-hightech-und-gottvertrauen-wie-laederach-aus-der-glarner-provinz-ein-globales-schokoladen-imperium-aufbaut-ld.10026964",
-    "zeit": "2026-12-24T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Kuba, ein militärischer Spaziergang? Das könnte eine fatale Fehleinschätzung sein",
-    "link": "https://www.nzz.ch/international/kuba-ein-militaerischer-spaziergang-das-koennte-eine-fatale-fehleinschaetzung-sein-ld.10099789",
-    "zeit": "2026-12-24T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Reparationen, Russland und die AfD: Warum Polen zunehmend kritisch auf Deutschland blickt",
-    "link": "https://www.nzz.ch/international/reparationen-russland-und-die-afd-warum-polen-zunehmend-kritisch-auf-deutschland-blickt-ld.10097055",
-    "zeit": "2026-12-24T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Milliarden für Ägyptens Nordküste: Die Golfstaaten weiten ihren Einfluss am Mittelmeer aus",
-    "link": "https://www.nzz.ch/international/luxusprojekte-in-aegypten-golfstaaten-sichern-sich-einfluss-am-mittelmeer-ld.10095928",
-    "zeit": "2026-12-24T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Friede auf Erden: Wie realistisch ist die Weihnachtsbotschaft für das Heilige Land?",
-    "link": "https://www.nzz.ch/pro/nahostkonflikt-ist-die-zweistaatenloesung-noch-realistisch-ld.10093243",
     "zeit": "2026-12-24T04:30:00+00:00",
     "quelle": "NZZ Wirtschaft",
     "gruppe": "Schweiz",
