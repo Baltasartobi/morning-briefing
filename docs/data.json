@@ -1,9 +1,8 @@
 {
- "aktualisiert": "2026-12-25T18:54:39+01:00",
+ "aktualisiert": "2026-12-28T13:56:40+01:00",
  "kernaussagen": [
-  "SMI +1.07%, DAX +1.41% führt",
-  "Franken stärker: EUR/CHF 0.9223 (−0.14%)",
-  "Gold +0.78% auf 3'646.70 USD/Unze"
+  "SMI +0.43%, S&P 500 +0.71% führt",
+  "Brent-Öl −2.73% auf 88.32 USD/Fass"
  ],
  "maerkte": [
   {
@@ -12,17 +11,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 15090.83984375,
-   "vortag": 14931.5400390625,
-   "veraenderung_pct": 1.0668678801433407,
-   "datum": "2026-12-23",
-   "ist_heute": false,
+   "kurs": 15156.48046875,
+   "vortag": 15090.83984375,
+   "veraenderung_pct": 0.43496999292047533,
+   "datum": "2026-12-28",
+   "ist_heute": true,
    "verlauf": [
-    14667.929688,
     14810.320312,
     14815.490234,
     14931.540039,
-    15090.839844
+    15090.839844,
+    15156.480469
    ]
   },
   {
@@ -31,17 +30,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 26305.619140625,
-   "vortag": 25939.9296875,
-   "veraenderung_pct": 1.4097549898187234,
-   "datum": "2026-12-23",
-   "ist_heute": false,
+   "kurs": 26359.630859375,
+   "vortag": 26305.619140625,
+   "veraenderung_pct": 0.20532388331657714,
+   "datum": "2026-12-28",
+   "ist_heute": true,
    "verlauf": [
-    25175.509766,
     25464.880859,
     25786.970703,
     25939.929688,
-    26305.619141
+    26305.619141,
+    26359.630859
    ]
   },
   {
@@ -50,17 +49,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 6257.18994140625,
+   "kurs": 6257.7900390625,
    "vortag": 6241.5,
-   "veraenderung_pct": 0.25138094057919336,
-   "datum": "2026-12-24",
-   "ist_heute": false,
+   "veraenderung_pct": 0.2609955789874219,
+   "datum": "2026-12-28",
+   "ist_heute": true,
    "verlauf": [
     6120.589844,
     6160.259766,
     6173.029785,
     6241.5,
-    6257.189941
+    6257.790039
    ]
   },
   {
@@ -107,17 +106,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 60615.390625,
-   "vortag": 60196.62890625,
-   "veraenderung_pct": 0.6956564285388378,
-   "datum": "2026-12-24",
-   "ist_heute": false,
+   "kurs": 59947.26953125,
+   "vortag": 60245.0390625,
+   "veraenderung_pct": -0.4942639856886588,
+   "datum": "2026-12-28",
+   "ist_heute": true,
    "verlauf": [
-    60482.351562,
-    61438.761719,
     61013.601562,
     60196.628906,
-    60615.390625
+    60615.390625,
+    60245.039062,
+    59947.269531
    ]
   }
  ],
@@ -127,19 +126,7 @@
    "symbol": "EURCHF=X",
    "einheit": "",
    "dezimalen": 4,
-   "verfuegbar": true,
-   "kurs": 0.9223099946975708,
-   "vortag": 0.9236299991607666,
-   "veraenderung_pct": -0.14291485382622593,
-   "datum": "2026-12-25",
-   "ist_heute": true,
-   "verlauf": [
-    0.92733,
-    0.92665,
-    0.92556,
-    0.92363,
-    0.92231
-   ]
+   "verfuegbar": false
   },
   {
    "name": "USD/CHF",
@@ -147,17 +134,17 @@
    "einheit": "",
    "dezimalen": 4,
    "verfuegbar": true,
-   "kurs": 0.8611000180244446,
+   "kurs": 0.8651300072669983,
    "vortag": 0.8654199838638306,
-   "veraenderung_pct": -0.49917565112128637,
-   "datum": "2026-12-25",
+   "veraenderung_pct": -0.03350703730431448,
+   "datum": "2026-12-28",
    "ist_heute": true,
    "verlauf": [
     0.86828,
     0.86571,
     0.86484,
     0.86542,
-    0.8611
+    0.86513
    ]
   },
   {
@@ -166,17 +153,17 @@
    "einheit": "USD/Unze",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 3646.699951171875,
-   "vortag": 3618.60009765625,
-   "veraenderung_pct": 0.7765393455282599,
-   "datum": "2026-12-24",
-   "ist_heute": false,
+   "kurs": 3603.5,
+   "vortag": 3646.699951171875,
+   "veraenderung_pct": -1.184631358496946,
+   "datum": "2026-12-28",
+   "ist_heute": true,
    "verlauf": [
-    3677.899902,
     3635.899902,
     3607.300049,
     3618.600098,
-    3646.699951
+    3646.699951,
+    3603.5
    ]
   },
   {
@@ -185,17 +172,17 @@
    "einheit": "USD/Fass",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 90.80000305175781,
-   "vortag": 90.6500015258789,
-   "veraenderung_pct": 0.16547327452176575,
-   "datum": "2026-12-24",
-   "ist_heute": false,
+   "kurs": 88.31999969482422,
+   "vortag": 90.80000305175781,
+   "veraenderung_pct": -2.73128113830563,
+   "datum": "2026-12-28",
+   "ist_heute": true,
    "verlauf": [
-    90.019997,
     90.610001,
     93.900002,
     90.650002,
-    90.800003
+    90.800003,
+    88.32
    ]
   },
   {
@@ -204,17 +191,17 @@
    "einheit": "USD",
    "dezimalen": 0,
    "verfuegbar": true,
-   "kurs": 49384.23828125,
-   "vortag": 49187.49609375,
-   "veraenderung_pct": 0.3999841486645561,
-   "datum": "2026-12-25",
+   "kurs": 48265.109375,
+   "vortag": 49236.98828125,
+   "veraenderung_pct": -1.973879679030044,
+   "datum": "2026-12-28",
    "ist_heute": true,
    "verlauf": [
-    44984.320312,
-    47983.519531,
-    46998.785156,
     49187.496094,
-    49384.238281
+    49856.128906,
+    49297.644531,
+    49236.988281,
+    48265.109375
    ]
   }
  ],
@@ -240,17 +227,17 @@
    "name": "Deutschland",
    "quelle": "bundesbank",
    "verfuegbar": true,
-   "wert": 3.32,
-   "vortag": 3.31,
-   "veraenderung_bp": 1.0,
-   "datum": "2026-12-23",
-   "ist_heute": false,
+   "wert": 3.36,
+   "vortag": 3.32,
+   "veraenderung_bp": 4.0,
+   "datum": "2026-12-28",
+   "ist_heute": true,
    "verlauf": [
-    3.21,
     3.25,
     3.28,
     3.31,
-    3.32
+    3.32,
+    3.36
    ]
   },
   {
@@ -278,17 +265,17 @@
    "einheit": "CHF",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 86.80999755859375,
-   "vortag": 85.91000366210938,
-   "veraenderung_pct": 1.047600812617966,
-   "datum": "2026-12-23",
-   "ist_heute": false,
+   "kurs": 87.19000244140625,
+   "vortag": 86.80999755859375,
+   "veraenderung_pct": 0.4377432248584112,
+   "datum": "2026-12-28",
+   "ist_heute": true,
    "verlauf": [
-    84.5,
     85.089996,
     84.870003,
     85.910004,
-    86.809998
+    86.809998,
+    87.190002
    ]
   },
   {
@@ -297,17 +284,17 @@
    "einheit": "CHF",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 130.75999450683594,
-   "vortag": 129.60000610351562,
-   "veraenderung_pct": 0.8950527381872186,
-   "datum": "2026-12-23",
-   "ist_heute": false,
+   "kurs": 131.67999267578125,
+   "vortag": 130.75999450683594,
+   "veraenderung_pct": 0.7035777054098968,
+   "datum": "2026-12-28",
+   "ist_heute": true,
    "verlauf": [
-    129.320007,
     130.039993,
     127.160004,
     129.600006,
-    130.759995
+    130.759995,
+    131.679993
    ]
   },
   {
@@ -316,17 +303,17 @@
    "einheit": "CHF",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 410.3999938964844,
-   "vortag": 404.70001220703125,
-   "veraenderung_pct": 1.4084461372680268,
-   "datum": "2026-12-23",
-   "ist_heute": false,
+   "kurs": 412.1000061035156,
+   "vortag": 410.3999938964844,
+   "veraenderung_pct": 0.41423300007652486,
+   "datum": "2026-12-28",
+   "ist_heute": true,
    "verlauf": [
-    394.899994,
     399.700012,
     403.799988,
     404.700012,
-    410.399994
+    410.399994,
+    412.100006
    ]
   },
   {
@@ -335,17 +322,17 @@
    "einheit": "CHF",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 37.79999923706055,
-   "vortag": 37.52000045776367,
-   "veraenderung_pct": 0.7462653941384456,
-   "datum": "2026-12-23",
-   "ist_heute": false,
+   "kurs": 38.13999938964844,
+   "vortag": 37.79999923706055,
+   "veraenderung_pct": 0.8994713212971295,
+   "datum": "2026-12-28",
+   "ist_heute": true,
    "verlauf": [
-    37.080002,
     37.23,
     37.540001,
     37.52,
-    37.799999
+    37.799999,
+    38.139999
    ]
   }
  ],
@@ -374,68 +361,228 @@
   ],
   "artikel": [
    {
-    "titel": "AI is accelerating cyberattacks. The playbook looks familiar",
-    "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-    "zeit": "2026-12-25T12:00:01+00:00",
+    "titel": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+    "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+    "zeit": "2026-12-28T12:48:41+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "325 000 Franken Umsatz, aber nur 6500 Franken von Spotify: Wie sich Schweizer Pop-Stars als KMU neu erfinden",
-    "link": "https://www.nzz.ch/wirtschaft/325-000-franken-umsatz-aber-nur-6500-franken-von-spotify-wie-sich-schweizer-pop-stars-als-kmu-neu-erfinden-ld.10079539",
-    "zeit": "2026-12-25T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "In Lateinamerika verschärft sich der Machtkampf zwischen China und den USA",
-    "link": "https://www.nzz.ch/pro/china-gegen-usa-machtkamp-in-lateinamerika-nimmt-zu-ld.10098608",
-    "zeit": "2026-12-25T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Wiederaufbau in Rekordzeit: Eine Explosion zerstörte im Mai die Raketenstartrampe von Blue Origin. Jetzt ist sie wieder bereit für Weltraumflüge",
-    "link": "https://www.nzz.ch/wissenschaft/blue-origins-raketen-startrampe-wiederaufbau-in-rekordzeit-ld.10096567",
-    "zeit": "2026-12-25T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "INTERVIEW - «Neutralität war nie eine unveränderliche Grösse», sagt die Historikerin",
-    "link": "https://www.nzz.ch/pro/weltgeschichte-historikerin-studer-hinterfragt-die-mythen-der-schweiz-ld.10087286",
-    "zeit": "2026-12-25T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Copper faces a $332 billion mining investment gap even as prices slide",
-    "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-    "zeit": "2026-12-25T02:26:05+00:00",
+    "titel": "U.S. closes Cuba airspace to commercial flights after attack",
+    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+    "zeit": "2026-12-28T12:25:14+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-    "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-    "zeit": "2026-12-25T00:22:25+00:00",
+    "titel": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+    "link": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
+    "zeit": "2026-12-28T11:00:01+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "Business is booming in the year-round Christmas town",
-    "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-    "zeit": "2026-12-24T22:35:24+00:00",
+    "titel": "Beziehungen USA-Schweiz – Trump stichelt gegen die Schweiz – diesmal wegen des Leitzinses",
+    "link": "https://www.srf.ch/news/international/beziehungen-usa-schweiz-trump-stichelt-gegen-die-schweiz-diesmal-wegen-des-leitzinses",
+    "zeit": "2026-12-28T10:23:49+00:00",
+    "quelle": "SRF Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "GASTKOMMENTAR - Abrüsten statt aufrüsten: eine neue Chance für Frieden auf dem Balkan",
+    "link": "https://www.nzz.ch/meinung/abruesten-statt-aufruesten-eine-neue-chance-fuer-frieden-auf-dem-balkan-ld.10066464",
+    "zeit": "2026-12-28T06:11:33+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+    "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+    "zeit": "2026-12-28T06:00:01+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
+   },
+   {
+    "titel": "MELDUNGEN WIRTSCHAFT - Gericht verbietet Meta-Brillen in den Niederlanden",
+    "link": "https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736",
+    "zeit": "2026-12-28T05:33:47+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Primärmarkt im Jahr 2026: Die Devise heisst mehr und kürzer",
+    "link": "https://www.finews.ch/news/finanzplatz/75200-primaermarkt-dezember-emissionsgeschaeft-schweizerkapitalmarkt-anleihenmarkt-zkb-raiffeisen-jahresrueckblick-auslandsegment-inlandsegment-hyperscaler",
+    "zeit": "2026-12-28T05:27:14+00:00",
+    "quelle": "finews.ch",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Teures Fischfutter – Darum werden Lachse neu mit Geflügel gefüttert",
+    "link": "https://www.srf.ch/news/wirtschaft/teures-fischfutter-darum-werden-lachse-neu-mit-gefluegel-gefuettert",
+    "zeit": "2026-12-28T04:58:03+00:00",
+    "quelle": "SRF Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Preise ändern sich heute schneller denn je. Das zwingt Notenbanken zum Umdenken",
+    "link": "https://www.nzz.ch/wirtschaft/preise-aendern-sich-heute-schneller-denn-je-das-zwingt-notenbanken-zum-umdenken-ld.10095216",
+    "zeit": "2026-12-28T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "INTERVIEW - «Siegen macht dumm. Das war in der Weltgeschichte schon immer so» – Philipp Blom erklärt, wie es zu den Krisen der Gegenwart kommen konnte",
+    "link": "https://www.nzz.ch/feuilleton/siegen-macht-dumm-das-war-in-der-weltgeschichte-schon-immer-so-philipp-blom-erklaert-im-grossen-gespraech-wie-es-zu-den-krisen-der-gegenwart-kommen-konnte-ld.10100524",
+    "zeit": "2026-12-28T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Jeder Witz eine Revolution: Das Putin-Regime erlebt eine Renaissance der sowjetischen Humorkultur",
+    "link": "https://www.nzz.ch/feuilleton/jeder-witz-eine-revolution-das-putin-regime-erlebt-eine-renaissance-der-sowjetischen-humorkultur-ld.10094252",
+    "zeit": "2026-12-28T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Trump, E-Autos und Energiepreise: Was uns 2026 positiv überrascht hat",
+    "link": "https://www.nzz.ch/pro/jahresrueckblick-2026-was-uns-positiv-ueberrascht-hat-ld.10085588",
+    "zeit": "2026-12-28T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Die gescheiterte Brückenbauerin: wie sich die Schweiz in Nordkorea verkalkulierte",
+    "link": "https://www.nzz.ch/schweiz/die-gescheitere-brueckenbauerin-wie-sich-die-schweiz-in-nordkorea-verkalkulierte-ld.10100373",
+    "zeit": "2026-12-28T04:28:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+    "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+    "zeit": "2026-12-28T04:04:59+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+    "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+    "zeit": "2026-12-28T03:51:54+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+    "zeit": "2026-12-28T02:29:02+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Japan’s megabanks are betting billions on India’s credit boom",
+    "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+    "zeit": "2026-12-28T02:01:54+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+    "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+    "zeit": "2026-12-28T01:54:58+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Trump says he will let export-control bill become law without his signature",
+    "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+    "zeit": "2026-12-27T22:58:31+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Industriestandort Schweiz – Darum lieben US-Pharmafirmen die Schweiz – noch",
+    "link": "https://www.srf.ch/news/wirtschaft/industriestandort-schweiz-darum-lieben-us-pharmafirmen-die-schweiz-noch",
+    "zeit": "2026-12-27T14:04:10+00:00",
+    "quelle": "SRF Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Schweizer Lachsfarm in Uri – Zuchtlachs aus Erstfeld: So nachhaltig ist er wirklich",
+    "link": "https://www.srf.ch/news/schweiz/schweizer-lachsfarm-in-uri-zuchtlachs-aus-erstfeld-so-nachhaltig-ist-er-wirklich",
+    "zeit": "2026-12-27T11:02:49+00:00",
+    "quelle": "SRF Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Reisen in die USA – Der Trump-Effekt? Schweizer Reisende bleiben USA weiter fern",
+    "link": "https://www.srf.ch/news/wirtschaft/reisen-in-die-usa-der-trump-effekt-schweizer-reisende-bleiben-usa-weiter-fern",
+    "zeit": "2026-12-27T07:27:07+00:00",
+    "quelle": "SRF Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Andreas Caminada – Der Spitzenkoch gibt Einblick in sein Gastro-Reich",
+    "link": "https://www.srf.ch/news/wirtschaft/andreas-caminada-der-spitzenkoch-gibt-einblick-in-sein-gastro-reich",
+    "zeit": "2026-12-27T06:57:05+00:00",
+    "quelle": "SRF Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Cyberangriffe und Datenlecks – Swisscom-Chef: Cyberbedrohung hat sich massiv verschärft",
+    "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-swisscom-chef-cyberbedrohung-hat-sich-massiv-verschaerft",
+    "zeit": "2026-12-27T04:42:12+00:00",
+    "quelle": "SRF Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Elon Musk, Sam Altman und Dario Amodei sind die Genies des KI-Zeitalters. Doch Mark Zuckerberg schlägt sie alle",
+    "link": "https://www.nzz.ch/wirtschaft/elon-musk-sam-altman-und-dario-amodei-sind-die-genies-des-ki-zeitalters-doch-mark-zuckerberg-schlaegt-sie-alle-ld.10101579",
+    "zeit": "2026-12-27T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Harte Zeiten für Pessimisten: Die Aktienrally dürfte auch 2027 weitergehen",
+    "link": "https://www.nzz.ch/wirtschaft/harte-zeiten-fuer-pessimisten-die-aktienrally-duerfte-auch-2027-weitergehen-ld.10101176",
+    "zeit": "2026-12-27T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Sind Sie auf der Suche nach einer garantierten Rendite? Dann sollen Sie die Hypothek zurückzahlen",
+    "link": "https://www.nzz.ch/wirtschaft/sind-sie-auf-der-suche-nach-einer-garantierten-rendite-dann-sollen-sie-die-hypothek-zurueckzahlen-ld.10101144",
+    "zeit": "2026-12-27T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
    },
    {
     "titel": "Streit um Smart Glasses – Heimliches Filmen: Gericht nimmt Meta in die Verantwortung",
@@ -446,90 +593,10 @@
     "sprache": "de"
    },
    {
-    "titel": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-    "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-    "zeit": "2026-12-24T16:44:04+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-    "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-    "zeit": "2026-12-24T16:34:28+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-    "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-    "zeit": "2026-12-24T16:11:59+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "MELDUNGEN WIRTSCHAFT - Gericht verbietet Meta-Brillen in den Niederlanden",
-    "link": "https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736",
-    "zeit": "2026-12-24T15:00:10+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-    "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-    "zeit": "2026-12-24T14:18:35+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-    "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-    "zeit": "2026-12-24T13:43:10+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-    "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
-    "zeit": "2026-12-24T13:15:01+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
     "titel": "Smart Glasses – Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
     "link": "https://www.srf.ch/news/wirtschaft/smart-glasses-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden",
     "zeit": "2026-12-24T12:47:33+00:00",
     "quelle": "SRF Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Schlechtes Signal für die Schweizer Uhrenindustrie: Maurice Lacroix wird für 17 Millionen in die Türkei verkauft",
-    "link": "https://www.nzz.ch/wirtschaft/schlechtes-signal-fuer-die-schweizer-uhrenindustrie-maurice-lacroix-wird-fuer-17-millionen-in-die-tuerkei-verkauft-ld.10100649",
-    "zeit": "2026-12-24T10:54:07+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Cyberangriffe und Datenlecks – Datenleck bei RailAway trifft rund 31'000 Kundenkonten",
-    "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-datenleck-bei-railaway-trifft-rund-31-000-kundenkonten",
-    "zeit": "2026-12-24T09:03:46+00:00",
-    "quelle": "SRF Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "DIE NEUESTEN ENTWICKLUNGEN - Handelsstreit: USA und China verlängern Stillhalteabkommen um weitere sechs Monate",
-    "link": "https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433",
-    "zeit": "2026-12-24T05:56:07+00:00",
-    "quelle": "NZZ Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
@@ -542,66 +609,10 @@
     "sprache": "de"
    },
    {
-    "titel": "Späte Bescherung für den Detailhandel: Erst kurz vor Weihnachten stürmen die Schweizer die Läden",
-    "link": "https://www.nzz.ch/wirtschaft/spaete-bescherung-fuer-den-detailhandel-erst-kurz-vor-weihnachten-stuermen-die-schweizer-die-laeden-ld.10098444",
-    "zeit": "2026-12-24T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "SERIE - «Ich wünsche mir ein Ende der ständigen Nörgelei», sagt Deutschlands Chef-Innovator",
-    "link": "https://www.nzz.ch/wirtschaft/ich-wuensche-mir-ein-ende-der-staendigen-noergelei-sagt-deutschlands-chef-innovator-ld.10087700",
-    "zeit": "2026-12-24T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Handwerk, Hightech und Gottvertrauen: wie Läderach aus der Glarner Provinz ein globales Schokoladen-Imperium aufbaut",
-    "link": "https://www.nzz.ch/wirtschaft/handwerk-hightech-und-gottvertrauen-wie-laederach-aus-der-glarner-provinz-ein-globales-schokoladen-imperium-aufbaut-ld.10026964",
-    "zeit": "2026-12-24T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Weihnachtsgeschäft – Erwachsene treiben die Nachfrage nach Spielwaren",
-    "link": "https://www.srf.ch/news/wirtschaft/weihnachtsgeschaeft-erwachsene-treiben-die-nachfrage-nach-spielwaren",
-    "zeit": "2026-12-23T19:09:11+00:00",
-    "quelle": "SRF Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Spital Wetzikon – Swiss Medical Network: Wer steckt hinter dem Spitalkonzern?",
-    "link": "https://www.srf.ch/news/schweiz/spital-wetzikon-swiss-medical-network-wer-steckt-hinter-dem-spitalkonzern",
-    "zeit": "2026-12-23T18:50:05+00:00",
-    "quelle": "SRF Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Uhrenindustrie – DKSH verkauft Uhrenmarke Maurice Lacroix in die Türkei",
-    "link": "https://www.srf.ch/news/wirtschaft/uhrenindustrie-dksh-verkauft-uhrenmarke-maurice-lacroix-in-die-tuerkei",
-    "zeit": "2026-12-23T14:10:56+00:00",
-    "quelle": "SRF Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
     "titel": "Valcambi, Ticino: Alles, was glitzert, ist Gold",
     "link": "https://www.finews.ch/news/finanzplatz/75196-valcambi-gold-edelmetallraffinerie-balerna-tessin-schweiz-simone-knobloch-goldhandel",
     "zeit": "2026-12-23T11:38:01+00:00",
     "quelle": "finews.ch",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Cyberangriffe auf Banken – So viel Bargeld sollte man laut Behörden zu Hause haben",
-    "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-auf-banken-so-viel-bargeld-sollte-man-laut-behoerden-zu-hause-haben",
-    "zeit": "2026-12-23T11:26:00+00:00",
-    "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
@@ -654,14 +665,6 @@
     "sprache": "de"
    },
    {
-    "titel": "Barometer der Investitionen – Alle investieren mehr – bloss die Pharma nicht",
-    "link": "https://www.srf.ch/news/wirtschaft/barometer-der-investitionen-alle-investieren-mehr-bloss-die-pharma-nicht",
-    "zeit": "2026-12-22T14:38:18+00:00",
-    "quelle": "SRF Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
     "titel": "Cyberattacken: Jetzt trifft es die Vaudoise",
     "link": "https://www.finews.ch/news/versicherungen/75179-serie-von-cyberangriffen-schweizer-finanzplatz-maerki-baumann-avaloq-und-abacus-vaudoise-datendiebstahl-kuenstliche-intelligenz",
     "zeit": "2026-12-22T13:12:30+00:00",
@@ -670,25 +673,9 @@
     "sprache": "de"
    },
    {
-    "titel": "«Ich staune, dass diese Einsicht keine Selbstverständlichkeit darstellt»",
-    "link": "https://www.finews.ch/news/finanzplatz/75176-schweizer-finanzplatz-2026-internationale-regulierungsentwicklung-neue-technologien-martin-hess-chefoekonom-der-schweizerischen-bankiervereinigung-wettbewerbsfaehigkeit-finanzplatz-schweiz",
-    "zeit": "2026-12-22T11:44:27+00:00",
-    "quelle": "finews.ch",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Gasversorgung gesichert? – Die Lage am Gasmarkt entspannt sich – für den Moment",
-    "link": "https://www.srf.ch/news/wirtschaft/gasversorgung-gesichert-die-lage-am-gasmarkt-entspannt-sich-fuer-den-moment",
-    "zeit": "2026-12-22T10:59:42+00:00",
-    "quelle": "SRF Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Commerzbank: Orcel gelingt der nächste Schritt",
-    "link": "https://www.finews.ch/news/banken/75172-unicredit-chef-andrea-orcel-erfolg-uebernahmekampf-commerzbank-vorstandschefin-bettina-orlopp-drei-ihrer-vorstandskollegen-treten-zurueck-antrag-vertrauensentzug-zurueckziehen",
-    "zeit": "2026-12-22T08:20:54+00:00",
+    "titel": "Schweizer Startup setzt auf das Nadelöhr des KI-Booms",
+    "link": "https://www.finews.ch/news/finanzplatz/75167-terracompute-eliott-harfouche-rechenzentren-ki-infrastruktur-family-offices-stromversorgung",
+    "zeit": "2026-12-22T06:45:40+00:00",
     "quelle": "finews.ch",
     "gruppe": "Schweiz",
     "sprache": "de"
