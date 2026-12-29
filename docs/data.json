@@ -1,9 +1,9 @@
 {
- "aktualisiert": "2026-12-29T13:17:36+01:00",
+ "aktualisiert": "2026-12-29T21:23:17+01:00",
  "kernaussagen": [
-  "SMI −0.44%, Nikkei 225 +1.35% führt",
-  "Franken schwächer: EUR/CHF 0.9241 (+0.15%)",
-  "Brent-Öl −2.33% auf 88.05 USD/Fass"
+  "SMI −0.40%, Nasdaq −0.64% am schwächsten",
+  "Franken stabil: EUR/CHF 0.9230 (+0.03%)",
+  "Brent-Öl −3.46% auf 87.03 USD/Fass"
  ],
  "maerkte": [
   {
@@ -12,9 +12,9 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 15100.919921875,
+   "kurs": 15106.599609375,
    "vortag": 15166.98046875,
-   "veraenderung_pct": -0.4355550335883307,
+   "veraenderung_pct": -0.3981073193798146,
    "datum": "2026-12-29",
    "ist_heute": true,
    "verlauf": [
@@ -22,7 +22,7 @@
     14931.540039,
     15090.839844,
     15166.980469,
-    15100.919922
+    15106.599609
    ]
   },
   {
@@ -31,9 +31,9 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 26463.169921875,
+   "kurs": 26493.640625,
    "vortag": 26454.580078125,
-   "veraenderung_pct": 0.03247015724547886,
+   "veraenderung_pct": 0.14765135851579902,
    "datum": "2026-12-29",
    "ist_heute": true,
    "verlauf": [
@@ -41,7 +41,7 @@
     25939.929688,
     26305.619141,
     26454.580078,
-    26463.169922
+    26493.640625
    ]
   },
   {
@@ -50,9 +50,9 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 6291.2001953125,
+   "kurs": 6296.8798828125,
    "vortag": 6290.64013671875,
-   "veraenderung_pct": 0.008903046138031279,
+   "veraenderung_pct": 0.09919095605752659,
    "datum": "2026-12-29",
    "ist_heute": true,
    "verlauf": [
@@ -60,7 +60,7 @@
     6173.029785,
     6241.5,
     6290.640137,
-    6291.200195
+    6296.879883
    ]
   },
   {
@@ -69,17 +69,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 7418.97021484375,
-   "vortag": 7430.93017578125,
-   "veraenderung_pct": -0.16094836924291922,
-   "datum": "2026-12-28",
-   "ist_heute": false,
+   "kurs": 7393.52978515625,
+   "vortag": 7418.97021484375,
+   "veraenderung_pct": -0.3429105246520514,
+   "datum": "2026-12-29",
+   "ist_heute": true,
    "verlauf": [
-    7349.160156,
     7318.069824,
     7378.439941,
     7430.930176,
-    7418.970215
+    7418.970215,
+    7393.529785
    ]
   },
   {
@@ -88,17 +88,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 25090.630859375,
-   "vortag": 25187.150390625,
-   "veraenderung_pct": -0.38320941334405445,
-   "datum": "2026-12-28",
-   "ist_heute": false,
+   "kurs": 24930.189453125,
+   "vortag": 25090.630859375,
+   "veraenderung_pct": -0.6394474780216708,
+   "datum": "2026-12-29",
+   "ist_heute": true,
    "verlauf": [
-    25017.279297,
     24745.980469,
     25028.960938,
     25187.150391,
-    25090.630859
+    25090.630859,
+    24930.189453
    ]
   },
   {
@@ -107,17 +107,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 60755.80859375,
-   "vortag": 59947.26953125,
-   "veraenderung_pct": 1.3487504415501617,
-   "datum": "2026-12-29",
-   "ist_heute": true,
+   "kurs": 59947.26953125,
+   "vortag": 60245.0390625,
+   "veraenderung_pct": -0.4942639856886588,
+   "datum": "2026-12-28",
+   "ist_heute": false,
    "verlauf": [
+    61013.601562,
     60196.628906,
     60615.390625,
     60245.039062,
-    59947.269531,
-    60755.808594
+    59947.269531
    ]
   }
  ],
@@ -128,9 +128,9 @@
    "einheit": "",
    "dezimalen": 4,
    "verfuegbar": true,
-   "kurs": 0.9240900278091431,
+   "kurs": 0.9229699969291687,
    "vortag": 0.922730028629303,
-   "veraenderung_pct": 0.1473886334728114,
+   "veraenderung_pct": 0.026006339061290795,
    "datum": "2026-12-29",
    "ist_heute": true,
    "verlauf": [
@@ -138,7 +138,7 @@
     0.92556,
     0.92363,
     0.92273,
-    0.92409
+    0.92297
    ]
   },
   {
@@ -147,9 +147,9 @@
    "einheit": "",
    "dezimalen": 4,
    "verfuegbar": true,
-   "kurs": 0.8656899929046631,
+   "kurs": 0.8687899708747864,
    "vortag": 0.8624899983406067,
-   "veraenderung_pct": 0.37101816487299377,
+   "veraenderung_pct": 0.7304400684414292,
    "datum": "2026-12-29",
    "ist_heute": true,
    "verlauf": [
@@ -157,7 +157,7 @@
     0.86484,
     0.86542,
     0.86249,
-    0.86569
+    0.86879
    ]
   },
   {
@@ -166,9 +166,9 @@
    "einheit": "USD/Unze",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 3603.300048828125,
+   "kurs": 3554.699951171875,
    "vortag": 3603.10009765625,
-   "veraenderung_pct": 0.005549420400652316,
+   "veraenderung_pct": -1.343291753561282,
    "datum": "2026-12-29",
    "ist_heute": true,
    "verlauf": [
@@ -176,7 +176,7 @@
     3618.600098,
     3646.699951,
     3603.100098,
-    3603.300049
+    3554.699951
    ]
   },
   {
@@ -185,9 +185,9 @@
    "einheit": "USD/Fass",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 88.05000305175781,
+   "kurs": 87.02999877929688,
    "vortag": 90.1500015258789,
-   "veraenderung_pct": -2.3294491831131636,
+   "veraenderung_pct": -3.460901490596635,
    "datum": "2026-12-29",
    "ist_heute": true,
    "verlauf": [
@@ -195,7 +195,7 @@
     90.650002,
     90.800003,
     90.150002,
-    88.050003
+    87.029999
    ]
   },
   {
@@ -204,9 +204,9 @@
    "einheit": "USD",
    "dezimalen": 0,
    "verfuegbar": true,
-   "kurs": 48322.140625,
+   "kurs": 47922.5703125,
    "vortag": 48965.03125,
-   "veraenderung_pct": -1.3129586739516252,
+   "veraenderung_pct": -2.128990650853513,
    "datum": "2026-12-29",
    "ist_heute": true,
    "verlauf": [
@@ -214,7 +214,7 @@
     49297.644531,
     49236.988281,
     48965.03125,
-    48322.140625
+    47922.570312
    ]
   }
  ],
@@ -257,17 +257,17 @@
    "name": "USA",
    "quelle": "yahoo",
    "verfuegbar": true,
-   "wert": 5.036,
-   "vortag": 5.028,
-   "veraenderung_bp": 0.8,
-   "datum": "2026-12-28",
-   "ist_heute": false,
+   "wert": 5.064,
+   "vortag": 5.036,
+   "veraenderung_bp": 2.8,
+   "datum": "2026-12-29",
+   "ist_heute": true,
    "verlauf": [
-    5.01,
     5.011,
     5.028,
     5.028,
-    5.036
+    5.036,
+    5.064
    ]
   }
  ],
@@ -278,9 +278,9 @@
    "einheit": "CHF",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 86.75,
+   "kurs": 86.63999938964844,
    "vortag": 87.1500015258789,
-   "veraenderung_pct": -0.4589805150607251,
+   "veraenderung_pct": -0.5852003755605462,
    "datum": "2026-12-29",
    "ist_heute": true,
    "verlauf": [
@@ -288,7 +288,7 @@
     85.910004,
     86.809998,
     87.150002,
-    86.75
+    86.639999
    ]
   },
   {
@@ -297,9 +297,9 @@
    "einheit": "CHF",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 130.60000610351562,
+   "kurs": 130.72000122070312,
    "vortag": 131.55999755859375,
-   "veraenderung_pct": -0.7296985959965308,
+   "veraenderung_pct": -0.6384891710844776,
    "datum": "2026-12-29",
    "ist_heute": true,
    "verlauf": [
@@ -307,7 +307,7 @@
     129.600006,
     130.759995,
     131.559998,
-    130.600006
+    130.720001
    ]
   },
   {
@@ -316,9 +316,9 @@
    "einheit": "CHF",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 407.6000061035156,
+   "kurs": 408.3999938964844,
    "vortag": 412.29998779296875,
-   "veraenderung_pct": -1.1399422334722797,
+   "veraenderung_pct": -0.9459117176696896,
    "datum": "2026-12-29",
    "ist_heute": true,
    "verlauf": [
@@ -326,7 +326,7 @@
     404.700012,
     410.399994,
     412.299988,
-    407.600006
+    408.399994
    ]
   },
   {
@@ -334,19 +334,7 @@
    "symbol": "UBSG.SW",
    "einheit": "CHF",
    "dezimalen": 2,
-   "verfuegbar": true,
-   "kurs": 38.34000015258789,
-   "vortag": 38.119998931884766,
-   "veraenderung_pct": 0.5771280872705065,
-   "datum": "2026-12-29",
-   "ist_heute": true,
-   "verlauf": [
-    37.540001,
-    37.52,
-    37.799999,
-    38.119999,
-    38.34
-   ]
+   "verfuegbar": false
   }
  ],
  "news": {
@@ -374,41 +362,113 @@
   ],
   "artikel": [
    {
-    "titel": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-    "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
-    "zeit": "2026-12-29T12:03:33+00:00",
+    "titel": "Börsenranking 2026 – Die Schweiz ist mit 3 Konzernen in den Top 100 vertreten",
+    "link": "https://www.srf.ch/news/wirtschaft/boersenranking-2026-die-schweiz-ist-mit-3-konzernen-in-den-top-100-vertreten",
+    "zeit": "2026-12-29T20:05:32+00:00",
+    "quelle": "SRF Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "zeit": "2026-12-29T19:44:35+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-    "zeit": "2026-12-29T11:19:30+00:00",
+    "titel": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+    "link": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+    "zeit": "2026-12-29T19:27:36+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-    "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-    "zeit": "2026-12-29T10:23:53+00:00",
+    "titel": "MELDUNGEN WIRTSCHAFT - Hacker stehlen Softwarecode von Googles KI-Modellen",
+    "link": "https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736",
+    "zeit": "2026-12-29T19:12:57+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+    "zeit": "2026-12-29T19:01:43+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-    "zeit": "2026-12-29T09:55:34+00:00",
+    "titel": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+    "link": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+    "zeit": "2026-12-29T18:28:32+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
    },
    {
-    "titel": "Treasury yields rise as investors await Fed Minutes",
-    "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-    "zeit": "2026-12-29T09:23:15+00:00",
+    "titel": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+    "link": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+    "zeit": "2026-12-29T17:56:37+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+    "link": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+    "zeit": "2026-12-29T16:56:12+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Amazon shares are doing something unusual",
+    "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+    "zeit": "2026-12-29T16:55:33+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Cyberangriffe und Datenlecks – Google meldet: Hacker klaut Codes von KI-Modellen",
+    "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-google-meldet-hacker-klaut-codes-von-ki-modellen",
+    "zeit": "2026-12-29T15:49:05+00:00",
+    "quelle": "SRF Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+    "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+    "zeit": "2026-12-29T14:51:07+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+    "link": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
+    "zeit": "2026-12-29T14:12:06+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Straffreiheit für Bausünder: Giorgia Meloni will Millionen Bauten nachträglich legalisieren",
+    "link": "https://www.nzz.ch/wirtschaft/straffreiheit-fuer-bausuender-meloni-will-millionen-bauten-nachtraeglich-legalisieren-ld.10100627",
+    "zeit": "2026-12-29T14:07:45+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Starbucks to test new food items in 2027 as turnaround gains steam",
+    "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+    "zeit": "2026-12-29T14:03:05+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
@@ -420,30 +480,6 @@
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
-   },
-   {
-    "titel": "Cyberangriffe und Datenlecks – Sicherheitsvorfall bei Landi: Hacker gelangen an Kundendaten",
-    "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-sicherheitsvorfall-bei-landi-hacker-gelangen-an-kundendaten",
-    "zeit": "2026-12-29T08:42:09+00:00",
-    "quelle": "SRF Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-    "zeit": "2026-12-29T05:17:31+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-    "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-    "zeit": "2026-12-29T04:42:42+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
    },
    {
     "titel": "Cyberattacken auf Banken: Die Behörden empfehlen eine Bargeldreserve zu Hause",
@@ -470,7 +506,7 @@
     "sprache": "de"
    },
    {
-    "titel": "Nach dem Schlag in Havanna: Wie weit können die USA gegen Kuba gehen?",
+    "titel": "Wie weit können die USA gegen Kuba gehen?",
     "link": "https://www.nzz.ch/pro/us-angriff-auf-kuba-vier-optionen-fuer-das-pentagon-nach-dem-schlag-in-havanna-ld.10102837",
     "zeit": "2026-12-29T04:30:00+00:00",
     "quelle": "NZZ Wirtschaft",
@@ -494,31 +530,7 @@
     "sprache": "de"
    },
    {
-    "titel": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-    "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-    "zeit": "2026-12-28T22:02:35+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
-    "link": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
-    "zeit": "2026-12-28T20:02:19+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "The housing market is still struggling, but prices keep rising. Here's why",
-    "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-    "zeit": "2026-12-28T19:56:55+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "Der US-Angriff auf Kuba: was Bilder, Karten und Grafiken über den Militärschlag aussagen",
+    "titel": "Was Bilder, Karten und Grafiken über den US-Militärschlag in Kuba verraten",
     "link": "https://www.nzz.ch/international/der-us-angriff-auf-kuba-was-bilder-karten-und-grafiken-ueber-den-militaerschlag-zeigen-ld.10102600",
     "zeit": "2026-12-28T17:00:00+00:00",
     "quelle": "NZZ Wirtschaft",
@@ -529,14 +541,6 @@
     "titel": "Die «Lex Nvidia» eröffnet im Konflikt zwischen den USA und China eine neue Front",
     "link": "https://www.nzz.ch/pro/die-lex-nvidia-eroeffnet-im-konflikt-zwischen-den-usa-und-china-eine-neue-front-ld.10102703",
     "zeit": "2026-12-28T16:25:53+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "KOMMENTAR - Serbiens Wahlsieger haben zu viel Zeit verloren",
-    "link": "https://www.nzz.ch/meinung/serbiens-studenten-keine-zeit-mehr-zu-verlieren-nach-praesidentschaftswahl-ld.10102794",
-    "zeit": "2026-12-28T16:00:00+00:00",
     "quelle": "NZZ Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
@@ -558,18 +562,18 @@
     "sprache": "de"
    },
    {
-    "titel": "Steht Kuba vor einem Regimewechsel? Was uns die Geschichte lehrt",
-    "link": "https://www.nzz.ch/pro/steht-kuba-vor-einem-regimewechsel-durch-die-usa-eine-analyse-der-geschichte-ld.10013508",
-    "zeit": "2026-12-28T12:56:24+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
     "titel": "Beziehungen USA-Schweiz – Trump stichelt gegen die Schweiz – diesmal wegen des Leitzinses",
     "link": "https://www.srf.ch/news/international/beziehungen-usa-schweiz-trump-stichelt-gegen-die-schweiz-diesmal-wegen-des-leitzinses",
     "zeit": "2026-12-28T10:23:49+00:00",
     "quelle": "SRF Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Die besondere Beziehung zwischen SIX und OTC Markets",
+    "link": "https://www.finews.ch/news/finanzplatz/75204-six-otcmarkets-europaischeinitiative-wachstumsunternehmen-jonathan-dickson-handelsliquiditaet-whitepaper-handelsplatz",
+    "zeit": "2026-12-28T09:30:05+00:00",
+    "quelle": "finews.ch",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
@@ -617,14 +621,6 @@
     "titel": "Andreas Caminada – Der Spitzenkoch gibt Einblick in sein Gastro-Reich",
     "link": "https://www.srf.ch/news/wirtschaft/andreas-caminada-der-spitzenkoch-gibt-einblick-in-sein-gastro-reich",
     "zeit": "2026-12-27T06:57:05+00:00",
-    "quelle": "SRF Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Streit um Smart Glasses – Heimliches Filmen: Gericht nimmt Meta in die Verantwortung",
-    "link": "https://www.srf.ch/news/wirtschaft/streit-um-smart-glasses-heimliches-filmen-gericht-nimmt-meta-in-die-verantwortung",
-    "zeit": "2026-12-24T18:38:42+00:00",
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
@@ -681,14 +677,6 @@
     "titel": "LGT schlägt bei den Australian Open auf",
     "link": "https://www.finews.ch/news/banken/75181-ubs-formel-1-bnp-paribas-french-open-internationale-banken-grossveranstaltungen-liechtensteinische-lgt-internationale-tennisbuehne",
     "zeit": "2026-12-23T05:26:54+00:00",
-    "quelle": "finews.ch",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Zurich: «KI könnte starke Marken noch wichtiger machen»",
-    "link": "https://www.finews.ch/news/versicherungen/75159-conny-kalcher-zurich-insurance-markenwert-kundenbindung-kuenstliche-intelligenz",
-    "zeit": "2026-12-21T14:01:14+00:00",
     "quelle": "finews.ch",
     "gruppe": "Schweiz",
     "sprache": "de"
