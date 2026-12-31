@@ -1,9 +1,9 @@
 {
- "aktualisiert": "2026-12-31T13:07:49+01:00",
+ "aktualisiert": "2026-12-31T21:08:25+01:00",
  "kernaussagen": [
-  "SMI −0.01%, S&P 500 −0.84% am schwächsten",
-  "Franken stärker: EUR/CHF 0.9218 (−0.05%)",
-  "Brent-Öl +2.75% auf 89.42 USD/Fass"
+  "SMI −0.01%, Nasdaq −1.16% am schwächsten",
+  "Franken stabil: EUR/CHF 0.9219 (−0.04%)",
+  "Brent-Öl +3.70% auf 90.25 USD/Fass"
  ],
  "maerkte": [
   {
@@ -50,9 +50,9 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 6311.31982421875,
+   "kurs": 6300.81005859375,
    "vortag": 6311.31982421875,
-   "veraenderung_pct": 0.0,
+   "veraenderung_pct": -0.16652246943136273,
    "datum": "2026-12-31",
    "ist_heute": true,
    "verlauf": [
@@ -60,7 +60,7 @@
     6290.640137,
     6296.879883,
     6311.319824,
-    6311.319824
+    6300.810059
    ]
   },
   {
@@ -69,17 +69,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 7331.43994140625,
-   "vortag": 7393.39990234375,
-   "veraenderung_pct": -0.8380442253347886,
-   "datum": "2026-12-30",
-   "ist_heute": false,
+   "kurs": 7253.64990234375,
+   "vortag": 7331.43994140625,
+   "veraenderung_pct": -1.0610472115192615,
+   "datum": "2026-12-31",
+   "ist_heute": true,
    "verlauf": [
-    7378.439941,
     7430.930176,
     7418.970215,
     7393.399902,
-    7331.439941
+    7331.439941,
+    7253.649902
    ]
   },
   {
@@ -88,17 +88,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 24729.8203125,
-   "vortag": 24936.330078125,
-   "veraenderung_pct": -0.8281481877165153,
-   "datum": "2026-12-30",
-   "ist_heute": false,
+   "kurs": 24443.79296875,
+   "vortag": 24729.8203125,
+   "veraenderung_pct": -1.1566090660409034,
+   "datum": "2026-12-31",
+   "ist_heute": true,
    "verlauf": [
-    25028.960938,
     25187.150391,
     25090.630859,
     24936.330078,
-    24729.820312
+    24729.820312,
+    24443.792969
    ]
   },
   {
@@ -128,9 +128,9 @@
    "einheit": "",
    "dezimalen": 4,
    "verfuegbar": true,
-   "kurs": 0.9218199849128723,
+   "kurs": 0.9218900203704834,
    "vortag": 0.9222999811172485,
-   "veraenderung_pct": -0.05204339306119632,
+   "veraenderung_pct": -0.044449827079962034,
    "datum": "2026-12-31",
    "ist_heute": true,
    "verlauf": [
@@ -138,7 +138,7 @@
     0.92273,
     0.92288,
     0.9223,
-    0.92182
+    0.92189
    ]
   },
   {
@@ -147,9 +147,9 @@
    "einheit": "",
    "dezimalen": 4,
    "verfuegbar": true,
-   "kurs": 0.8706600069999695,
+   "kurs": 0.8745599985122681,
    "vortag": 0.8678900003433228,
-   "veraenderung_pct": 0.3191656379899488,
+   "veraenderung_pct": 0.7685303628693463,
    "datum": "2026-12-31",
    "ist_heute": true,
    "verlauf": [
@@ -157,7 +157,7 @@
     0.86249,
     0.86471,
     0.86789,
-    0.87066
+    0.87456
    ]
   },
   {
@@ -166,9 +166,9 @@
    "einheit": "USD/Unze",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 3563.60009765625,
+   "kurs": 3590.300048828125,
    "vortag": 3533.60009765625,
-   "veraenderung_pct": 0.8489925054025793,
+   "veraenderung_pct": 1.6045944533871426,
    "datum": "2026-12-31",
    "ist_heute": true,
    "verlauf": [
@@ -176,7 +176,7 @@
     3603.100098,
     3564.199951,
     3533.600098,
-    3563.600098
+    3590.300049
    ]
   },
   {
@@ -185,9 +185,9 @@
    "einheit": "USD/Fass",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 89.41999816894531,
+   "kurs": 90.25,
    "vortag": 87.02999877929688,
-   "veraenderung_pct": 2.746178815547662,
+   "veraenderung_pct": 3.6998750613209452,
    "datum": "2026-12-31",
    "ist_heute": true,
    "verlauf": [
@@ -195,7 +195,7 @@
     90.150002,
     89.370003,
     87.029999,
-    89.419998
+    90.25
    ]
   },
   {
@@ -204,9 +204,9 @@
    "einheit": "USD",
    "dezimalen": 0,
    "verfuegbar": true,
-   "kurs": 50946.33984375,
+   "kurs": 49207.87109375,
    "vortag": 49938.203125,
-   "veraenderung_pct": 2.0187685092043495,
+   "veraenderung_pct": -1.4624715859757886,
    "datum": "2026-12-31",
    "ist_heute": true,
    "verlauf": [
@@ -214,7 +214,7 @@
     48965.03125,
     48033.078125,
     49938.203125,
-    50946.339844
+    49207.871094
    ]
   }
  ],
@@ -257,17 +257,17 @@
    "name": "USA",
    "quelle": "yahoo",
    "verfuegbar": true,
-   "wert": 5.056,
-   "vortag": 5.064,
-   "veraenderung_bp": -0.8,
-   "datum": "2026-12-30",
-   "ist_heute": false,
+   "wert": 5.2,
+   "vortag": 5.056,
+   "veraenderung_bp": 14.4,
+   "datum": "2026-12-31",
+   "ist_heute": true,
    "verlauf": [
-    5.028,
     5.028,
     5.036,
     5.064,
-    5.056
+    5.056,
+    5.2
    ]
   }
  ],
@@ -374,9 +374,89 @@
   ],
   "artikel": [
    {
-    "titel": "You may qualify for more student loan assistance at work in 2027. Here's how",
+    "titel": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+    "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+    "zeit": "2026-12-31T19:29:07+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+    "zeit": "2026-12-31T19:21:31+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+    "link": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+    "zeit": "2026-12-31T18:06:35+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+    "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+    "zeit": "2026-12-31T17:37:44+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+    "zeit": "2026-12-31T17:03:21+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Energy investing outlook for 2027: Four themes to watch",
+    "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+    "zeit": "2026-12-31T17:02:05+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+    "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+    "zeit": "2026-12-31T16:20:58+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
     "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-    "zeit": "2026-12-31T12:00:01+00:00",
+    "zeit": "2026-12-31T15:23:57+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Die Börsen-Aufreger 2026 – Diese drei Aktien sorgen für Stirnrunzeln",
+    "link": "https://www.srf.ch/news/wirtschaft/die-boersen-aufreger-2026-diese-drei-aktien-sorgen-fuer-stirnrunzeln",
+    "zeit": "2026-12-31T14:28:35+00:00",
+    "quelle": "SRF Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Nike: Just buy it — for less, says Mike Khouw",
+    "link": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+    "zeit": "2026-12-31T13:28:05+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Bombshell court ruling takes down one of crypto’s hottest trades",
+    "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+    "zeit": "2026-12-31T12:27:24+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
@@ -390,36 +470,12 @@
     "sprache": "de"
    },
    {
-    "titel": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-    "zeit": "2026-12-31T10:34:24+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
     "titel": "DIE NEUESTEN ENTWICKLUNGEN - Handelsstreit: Trump verhängt Zoll auf raffiniertes Kupfer",
     "link": "https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433",
     "zeit": "2026-12-31T08:50:18+00:00",
     "quelle": "NZZ Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
-   },
-   {
-    "titel": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-    "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-    "zeit": "2026-12-31T06:00:01+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-    "zeit": "2026-12-31T05:39:43+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
    },
    {
     "titel": "Altjahrswoche am teuersten – 139 Franken für einen Tag – neuer Rekord für Skitickets",
@@ -438,7 +494,7 @@
     "sprache": "de"
    },
    {
-    "titel": "Trump sieht Kuba als neuen Iran: Aber wollte Havanna wirklich amerikanische Schiffe beschiessen?",
+    "titel": "Trump sieht Kuba als neuen Iran. Aber wollte Havanna wirklich amerikanische Schiffe beschiessen?",
     "link": "https://www.nzz.ch/wirtschaft/kuba-usa-rechtfertigen-angriff-mit-drohnengefahr-fuer-gastanker-und-lng-exporte-ld.10104467",
     "zeit": "2026-12-31T04:30:00+00:00",
     "quelle": "NZZ Wirtschaft",
@@ -446,7 +502,7 @@
     "sprache": "de"
    },
    {
-    "titel": "Himmelhoch jauchzend, zu Tode betrübt: Das war das Jahr 2026 in zehn Aktien",
+    "titel": "Zehn Aktien, die das Börsenjahr 2026 prägten",
     "link": "https://www.nzz.ch/wirtschaft/himmelhoch-jauchzend-zu-tode-betruebt-das-war-das-jahr-2026-in-zehn-aktien-ld.10102797",
     "zeit": "2026-12-31T04:30:00+00:00",
     "quelle": "NZZ Wirtschaft",
@@ -462,7 +518,7 @@
     "sprache": "de"
    },
    {
-    "titel": "KOMMENTAR - OSZE-Vorsitz: Die Schweiz hat eine totgesagte Organisation neu belebt",
+    "titel": "KOMMENTAR - Die Schweiz hat die OSZE neu belebt. Bevor die Schweiz das Präsidium übernahm, war die Organisation totgesagt",
     "link": "https://www.nzz.ch/meinung/osze-vorsitz-der-schweiz-neue-stabilitaet-fuer-eine-totgesagte-organisation-ld.10104442",
     "zeit": "2026-12-31T04:30:00+00:00",
     "quelle": "NZZ Wirtschaft",
@@ -478,44 +534,12 @@
     "sprache": "de"
    },
    {
-    "titel": "Ukraine, Raumfahrt und Gen Z: Worauf wir 2027 achten müssen",
+    "titel": "Was 2027 auf dem Spiel steht",
     "link": "https://www.nzz.ch/pro/ukraine-ki-und-gen-z-ein-ausblick-auf-2027-ld.10085593",
     "zeit": "2026-12-31T04:30:00+00:00",
     "quelle": "NZZ Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
-   },
-   {
-    "titel": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-    "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-    "zeit": "2026-12-31T03:26:20+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "China's factory activity contracts for a third straight month",
-    "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-    "zeit": "2026-12-31T02:42:53+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-    "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-    "zeit": "2026-12-30T23:13:14+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-    "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-    "zeit": "2026-12-30T22:21:39+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
    },
    {
     "titel": "Aktienkurs sinkt wegen Aussage – Kunden als «Verrückte» bezeichnet: Gucci-Boss entschuldigt sich",
@@ -526,28 +550,12 @@
     "sprache": "de"
    },
    {
-    "titel": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-    "zeit": "2026-12-30T21:17:47+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
     "titel": "Cyberangriffe und Datenlecks – Mieterinnen- und Mieterverband meldet Cyberangriff",
     "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-mieterinnen-und-mieterverband-meldet-cyberangriff",
     "zeit": "2026-12-30T20:11:24+00:00",
     "quelle": "SRF Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
-   },
-   {
-    "titel": "Prediction market traders are split on rate outlook for 2027",
-    "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-    "zeit": "2026-12-30T19:47:49+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
    },
    {
     "titel": "Von Vermögen bis Lohn – In der Schweiz sprechen Familien kaum übers Geld",
@@ -630,14 +638,6 @@
     "sprache": "de"
    },
    {
-    "titel": "Börsenranking 2026 – Die Schweiz ist mit 3 Konzernen in den Top 100 vertreten",
-    "link": "https://www.srf.ch/news/wirtschaft/boersenranking-2026-die-schweiz-ist-mit-3-konzernen-in-den-top-100-vertreten",
-    "zeit": "2026-12-29T20:05:32+00:00",
-    "quelle": "SRF Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
     "titel": "Primärmarkt für Frankenanleihen: Welche Bank hatte 2026 die Nase vorn?",
     "link": "https://www.finews.ch/news/finanzplatz/75209-leaguetable-primaermarkt-emissionsgeschaeft-anleihenmarkt-schweizerkapitalmarkt-inlandsegment-auslandsegment-pfandbriefe-hyperscaler",
     "zeit": "2026-12-29T09:27:28+00:00",
@@ -686,9 +686,9 @@
     "sprache": "de"
    },
    {
-    "titel": "Zurich: «KI könnte starke Marken noch wichtiger machen»",
-    "link": "https://www.finews.ch/news/versicherungen/75159-conny-kalcher-zurich-insurance-markenwert-kundenbindung-kuenstliche-intelligenz",
-    "zeit": "2026-12-21T14:01:14+00:00",
+    "titel": "Gold und Silber: Vom Rekordrausch zum Absturz",
+    "link": "https://www.finews.ch/news/finanzplatz/75155-edelmetalle-gold-silber-hoehenflug-rekordpreise-zehnjahresvergleich-aktienmarkt",
+    "zeit": "2026-12-21T12:25:25+00:00",
     "quelle": "finews.ch",
     "gruppe": "Schweiz",
     "sprache": "de"
