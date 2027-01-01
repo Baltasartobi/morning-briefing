@@ -1,9 +1,9 @@
 {
- "aktualisiert": "2026-12-31T21:08:25+01:00",
+ "aktualisiert": "2027-01-01T13:32:22+01:00",
  "kernaussagen": [
-  "SMI −0.01%, Nasdaq −1.16% am schwächsten",
-  "Franken stabil: EUR/CHF 0.9219 (−0.04%)",
-  "Brent-Öl +3.70% auf 90.25 USD/Fass"
+  "SMI −0.01%, Nasdaq −0.96% am schwächsten",
+  "Franken schwächer: EUR/CHF 0.9214 (+0.08%)",
+  "Brent-Öl +3.79% auf 90.33 USD/Fass"
  ],
  "maerkte": [
   {
@@ -54,7 +54,7 @@
    "vortag": 6311.31982421875,
    "veraenderung_pct": -0.16652246943136273,
    "datum": "2026-12-31",
-   "ist_heute": true,
+   "ist_heute": false,
    "verlauf": [
     6241.5,
     6290.640137,
@@ -69,17 +69,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 7253.64990234375,
+   "kurs": 7265.60986328125,
    "vortag": 7331.43994140625,
-   "veraenderung_pct": -1.0610472115192615,
+   "veraenderung_pct": -0.8979147159510537,
    "datum": "2026-12-31",
-   "ist_heute": true,
+   "ist_heute": false,
    "verlauf": [
     7430.930176,
     7418.970215,
     7393.399902,
     7331.439941,
-    7253.649902
+    7265.609863
    ]
   },
   {
@@ -88,17 +88,17 @@
    "einheit": "",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 24443.79296875,
+   "kurs": 24493.169921875,
    "vortag": 24729.8203125,
-   "veraenderung_pct": -1.1566090660409034,
+   "veraenderung_pct": -0.9569434295702561,
    "datum": "2026-12-31",
-   "ist_heute": true,
+   "ist_heute": false,
    "verlauf": [
     25187.150391,
     25090.630859,
     24936.330078,
     24729.820312,
-    24443.792969
+    24493.169922
    ]
   },
   {
@@ -128,17 +128,17 @@
    "einheit": "",
    "dezimalen": 4,
    "verfuegbar": true,
-   "kurs": 0.9218900203704834,
-   "vortag": 0.9222999811172485,
-   "veraenderung_pct": -0.044449827079962034,
-   "datum": "2026-12-31",
+   "kurs": 0.9214199781417847,
+   "vortag": 0.9207000136375427,
+   "veraenderung_pct": 0.07819751206448178,
+   "datum": "2027-01-01",
    "ist_heute": true,
    "verlauf": [
-    0.92363,
     0.92273,
     0.92288,
     0.9223,
-    0.92189
+    0.9207,
+    0.92142
    ]
   },
   {
@@ -147,17 +147,17 @@
    "einheit": "",
    "dezimalen": 4,
    "verfuegbar": true,
-   "kurs": 0.8745599985122681,
-   "vortag": 0.8678900003433228,
-   "veraenderung_pct": 0.7685303628693463,
-   "datum": "2026-12-31",
+   "kurs": 0.8743399977684021,
+   "vortag": 0.8689000010490417,
+   "veraenderung_pct": 0.6260785720787698,
+   "datum": "2027-01-01",
    "ist_heute": true,
    "verlauf": [
-    0.86542,
     0.86249,
     0.86471,
     0.86789,
-    0.87456
+    0.8689,
+    0.87434
    ]
   },
   {
@@ -166,17 +166,17 @@
    "einheit": "USD/Unze",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 3590.300048828125,
+   "kurs": 3596.699951171875,
    "vortag": 3533.60009765625,
-   "veraenderung_pct": 1.6045944533871426,
+   "veraenderung_pct": 1.7857100908922119,
    "datum": "2026-12-31",
-   "ist_heute": true,
+   "ist_heute": false,
    "verlauf": [
     3646.699951,
     3603.100098,
     3564.199951,
     3533.600098,
-    3590.300049
+    3596.699951
    ]
   },
   {
@@ -185,17 +185,17 @@
    "einheit": "USD/Fass",
    "dezimalen": 2,
    "verfuegbar": true,
-   "kurs": 90.25,
+   "kurs": 90.33000183105469,
    "vortag": 87.02999877929688,
-   "veraenderung_pct": 3.6998750613209452,
+   "veraenderung_pct": 3.7917994921802034,
    "datum": "2026-12-31",
-   "ist_heute": true,
+   "ist_heute": false,
    "verlauf": [
     90.800003,
     90.150002,
     89.370003,
     87.029999,
-    90.25
+    90.330002
    ]
   },
   {
@@ -204,17 +204,17 @@
    "einheit": "USD",
    "dezimalen": 0,
    "verfuegbar": true,
-   "kurs": 49207.87109375,
-   "vortag": 49938.203125,
-   "veraenderung_pct": -1.4624715859757886,
-   "datum": "2026-12-31",
+   "kurs": 49386.8984375,
+   "vortag": 49323.1875,
+   "veraenderung_pct": 0.1291703572483094,
+   "datum": "2027-01-01",
    "ist_heute": true,
    "verlauf": [
-    49236.988281,
     48965.03125,
     48033.078125,
     49938.203125,
-    49207.871094
+    49323.1875,
+    49386.898438
    ]
   }
  ],
@@ -261,7 +261,7 @@
    "vortag": 5.056,
    "veraenderung_bp": 14.4,
    "datum": "2026-12-31",
-   "ist_heute": true,
+   "ist_heute": false,
    "verlauf": [
     5.028,
     5.036,
@@ -374,6 +374,102 @@
   ],
   "artikel": [
    {
+    "titel": "DIE NEUESTEN ENTWICKLUNGEN - Handelsstreit: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+    "link": "https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433",
+    "zeit": "2027-01-01T09:00:49+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+    "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+    "zeit": "2027-01-01T08:05:30+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+    "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+    "zeit": "2027-01-01T05:01:01+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Europas Reisebranche warnt vor langen Wartezeiten wegen des neuen EU-Einreisesystems",
+    "link": "https://www.nzz.ch/wirtschaft/europas-reisebranche-warnt-vor-langen-wartezeiten-wegen-des-neuen-eu-einreisesystems-ld.10105135",
+    "zeit": "2027-01-01T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Für 23 000 Franken kauften sie einen Namen – und machten daraus eine der begehrtesten Uhrenmarken der Welt",
+    "link": "https://www.nzz.ch/wirtschaft/uhrenindustrie/fuer-23-000-franken-kauften-sie-einen-namen-und-machten-daraus-eine-der-begehrtesten-uhrenmarken-der-welt-ld.10038085",
+    "zeit": "2027-01-01T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Zwischen Neubeginn und Übergang: was Juden und Christen unter Neujahr verstehen",
+    "link": "https://www.nzz.ch/pro/zwischen-neubeginn-und-uebergang-was-juden-und-christen-unter-neujahr-verstehen-ld.10105102",
+    "zeit": "2027-01-01T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "KOMMENTAR - Die Märchenstunde aus dem Silicon Valley",
+    "link": "https://www.nzz.ch/meinung/die-maerchenstunde-aus-dem-silicon-valley-oder-warum-geoffrey-hinton-geschichte-lesen-sollte-ld.10104286",
+    "zeit": "2027-01-01T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "China bezahlt Paare fürs Heiraten",
+    "link": "https://www.nzz.ch/international/china-bietet-praemien-fuer-heiratswillige-paare-an-chinesen-reagieren-mit-ironie-ld.10103854",
+    "zeit": "2027-01-01T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "INTERVIEW - «Der Mond war eine Enttäuschung», sagt der Weltraumforscher",
+    "link": "https://www.nzz.ch/pro/weltraumhistoriker-geppert-der-mond-war-eine-enttaeuschung-ld.10087315",
+    "zeit": "2027-01-01T04:30:00+00:00",
+    "quelle": "NZZ Wirtschaft",
+    "gruppe": "Schweiz",
+    "sprache": "de"
+   },
+   {
+    "titel": "Trump hikes Canada auto tariffs to 35%",
+    "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+    "zeit": "2026-12-31T23:22:08+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+    "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+    "zeit": "2026-12-31T21:18:13+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
+    "titel": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "zeit": "2026-12-31T20:07:56+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
     "titel": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
     "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
     "zeit": "2026-12-31T19:29:07+00:00",
@@ -398,41 +494,17 @@
     "sprache": "en"
    },
    {
+    "titel": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+    "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+    "zeit": "2026-12-31T17:45:33+00:00",
+    "quelle": "CNBC",
+    "gruppe": "International",
+    "sprache": "en"
+   },
+   {
     "titel": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
     "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
     "zeit": "2026-12-31T17:37:44+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-    "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-    "zeit": "2026-12-31T17:03:21+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "Energy investing outlook for 2027: Four themes to watch",
-    "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-    "zeit": "2026-12-31T17:02:05+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-    "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-    "zeit": "2026-12-31T16:20:58+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-    "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-    "zeit": "2026-12-31T15:23:57+00:00",
     "quelle": "CNBC",
     "gruppe": "International",
     "sprache": "en"
@@ -446,34 +518,10 @@
     "sprache": "de"
    },
    {
-    "titel": "Nike: Just buy it — for less, says Mike Khouw",
-    "link": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
-    "zeit": "2026-12-31T13:28:05+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
-    "titel": "Bombshell court ruling takes down one of crypto’s hottest trades",
-    "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-    "zeit": "2026-12-31T12:27:24+00:00",
-    "quelle": "CNBC",
-    "gruppe": "International",
-    "sprache": "en"
-   },
-   {
     "titel": "Jahresrückblick 2026 – Aargau bis Zürich: Diese Geschichten prägten 2026 Ihren Kanton",
     "link": "https://www.srf.ch/news/schweiz/jahresrueckblick-2026-aargau-bis-zuerich-diese-geschichten-praegten-2026-ihren-kanton",
     "zeit": "2026-12-31T10:49:40+00:00",
     "quelle": "SRF Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "DIE NEUESTEN ENTWICKLUNGEN - Handelsstreit: Trump verhängt Zoll auf raffiniertes Kupfer",
-    "link": "https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433",
-    "zeit": "2026-12-31T08:50:18+00:00",
-    "quelle": "NZZ Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
@@ -518,30 +566,6 @@
     "sprache": "de"
    },
    {
-    "titel": "KOMMENTAR - Die Schweiz hat die OSZE neu belebt. Bevor die Schweiz das Präsidium übernahm, war die Organisation totgesagt",
-    "link": "https://www.nzz.ch/meinung/osze-vorsitz-der-schweiz-neue-stabilitaet-fuer-eine-totgesagte-organisation-ld.10104442",
-    "zeit": "2026-12-31T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Seinem Grossvater sagte er, er werde Kuba befreien. Dafür opferte Marco Rubio fast alles. Sogar geflohene Kubaner",
-    "link": "https://www.nzz.ch/international/marco-rubios-endspiel-der-kampf-um-ein-freies-kuba-ld.10104408",
-    "zeit": "2026-12-31T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Was 2027 auf dem Spiel steht",
-    "link": "https://www.nzz.ch/pro/ukraine-ki-und-gen-z-ein-ausblick-auf-2027-ld.10085593",
-    "zeit": "2026-12-31T04:30:00+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
     "titel": "Aktienkurs sinkt wegen Aussage – Kunden als «Verrückte» bezeichnet: Gucci-Boss entschuldigt sich",
     "link": "https://www.srf.ch/news/gesellschaft/aktienkurs-sinkt-wegen-aussage-kunden-als-verrueckte-bezeichnet-gucci-boss-entschuldigt-sich",
     "zeit": "2026-12-30T21:21:45+00:00",
@@ -578,30 +602,6 @@
     "link": "https://www.srf.ch/news/wirtschaft/finanzprobleme-betreibungen-in-millionenhoehe-micasa-rutscht-tiefer-in-die-krise",
     "zeit": "2026-12-30T15:53:31+00:00",
     "quelle": "SRF Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Weihnachtseinbrecher bei Google: Was der Diebstahl von Gemini-Code für die KI-Branche bedeutet",
-    "link": "https://www.nzz.ch/wissenschaft/weihnachtseinbrecher-bei-google-was-der-diebstahl-von-gemini-code-fuer-die-ki-branche-bedeutet-ld.10104424",
-    "zeit": "2026-12-30T15:46:49+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Herbe Niederlage für die Beschuldigten im Fall Raiffeisen – und eine Rüge für die Staatsanwaltschaft",
-    "link": "https://www.nzz.ch/wirtschaft/richtungsweisender-entscheid-im-fall-raiffeisen-das-bundesgericht-weist-die-beschwerde-von-pierin-vincenz-und-seinen-mitangeklagten-ab-ld.10104418",
-    "zeit": "2026-12-30T15:44:15+00:00",
-    "quelle": "NZZ Wirtschaft",
-    "gruppe": "Schweiz",
-    "sprache": "de"
-   },
-   {
-    "titel": "Im Winter zieht es viele Touristen für eine Kreuzfahrt in die Karibik – doch wegen des Kuba-Konflikts droht die Nachfrage einzubrechen",
-    "link": "https://www.nzz.ch/wirtschaft/kuba-konflikt-bei-karibik-kreuzfahrten-drohen-einnahmeverluste-ld.10104320",
-    "zeit": "2026-12-30T13:27:23+00:00",
-    "quelle": "NZZ Wirtschaft",
     "gruppe": "Schweiz",
     "sprache": "de"
    },
